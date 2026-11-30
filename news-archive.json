@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "sciam-2026-11-22-record-hot-day",
+      "published": "2026-11-22T20:19:00+00:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "Earth logs its most abnormally hot day on record",
+      "summary": "Preliminary Copernicus data show the globe ran 2.12°C above the preindustrial average on Nov. 20. Scientists point to human-caused warming plus a powerful, still-growing El Niño, and say more days above 2°C are likely in the coming months.",
+      "source": "Scientific American",
+      "url": "https://www.yahoo.com/news/science/articles/earth-just-saw-most-anomalously-201900464.html"
+    },
+    {
+      "id": "foxweather-2026-11-22-west-coast-storm-train",
+      "published": "2026-11-22T07:30:00-05:00",
+      "tag": "Rain",
+      "icon": "🌧️",
+      "title": "Storm after storm to bring rain and feet of mountain snow to the West this week",
+      "summary": "A string of storms starts Tuesday with rain from Washington into Northern California, adding to flooding in already soaked areas. The Sierra Nevada, Cascades and Rockies could get feet of snow, and coastal flood alerts cover the Bay Area and Southern California. Flight delays are expected at Seattle-Tacoma and San Francisco airports.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/relentless-storm-train-takes-aim-west-coast-thanksgiving-travel-delays"
+    },
+    {
+      "id": "weathercom-2026-11-22-macys-parade-weather-history",
+      "published": "2026-11-22T07:00:00-05:00",
+      "tag": "Forecast",
+      "icon": "🎈",
+      "title": "A century of Macy's parade weather, from snow to balloon-grounding wind",
+      "summary": "With the 100th Macy's parade days away, The Weather Channel looked back at its weather extremes: 1971 was the only year every balloon stayed grounded, 1989 brought 4.4 inches of snow, and 2018 was the coldest at 17 degrees. Strong gusts in 1997 led to the city's balloon wind limits. This year's outlook hints at a cold, wet morning.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/11/22/news/weather/macys-thanksgiving-parade-weather-history"
+    },
+    {
       "id": "foxweather-2026-11-21-texas-prediction-system",
       "published": "2026-11-21T14:26:00-05:00",
       "tag": "Science",

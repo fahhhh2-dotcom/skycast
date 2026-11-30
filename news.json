@@ -1,6 +1,36 @@
 {
-  "updated": "2026-11-25T10:39:16-06:00",
+  "updated": "2026-11-30T10:39:46-06:00",
   "articles": [
+    {
+      "id": "aldotcom-2026-11-30-hurricane-season-ends",
+      "published": "2026-11-30T06:01:00-06:00",
+      "tag": "Hurricane",
+      "icon": "🌀",
+      "title": "Hurricane season ends with just one Atlantic hurricane, the fewest since 1925",
+      "summary": "The Atlantic produced 10 named storms but only one hurricane, Isaias, which hit near Destin, Florida, on Oct. 9 and was blamed for nine deaths. Meanwhile, the combined eastern and central Pacific had its most active season on record, which was tied to one of the strongest El Niños on record.",
+      "source": "AL.com",
+      "url": "https://www.yahoo.com/news/weather-news/articles/hurricane-season-2026-ends-today-120111133.html"
+    },
+    {
+      "id": "abcnews-2026-11-29-post-holiday-wind-rain",
+      "published": "2026-11-29T12:41:00-05:00",
+      "tag": "Wind",
+      "icon": "💨",
+      "title": "Strong winds and rain greet travelers heading home after Thanksgiving",
+      "summary": "Wind alerts stretched from New Mexico to Georgia on Sunday, after gusts topped 60 mph in parts of the southern High Plains. Soaking rain was set to sweep the East Coast Sunday night into Monday, with colder air arriving Tuesday.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/US/post-holiday-travelers-face-rough-ride-home-stormy/story?id=138512483"
+    },
+    {
+      "id": "foxweather-2026-11-28-socal-flash-flood-storm",
+      "published": "2026-11-28T12:57:00-05:00",
+      "tag": "Flood",
+      "icon": "🌧️",
+      "title": "Southern California faces flash flood threat as cross-country storm kicks off December",
+      "summary": "More than 32 million people, including in Los Angeles and San Diego, face a Level 3 of 4 flash flood risk starting Monday night, with 2 to 3 inches of rain likely and up to 7 inches in spots. The storm then heads east, bringing severe storm chances to the Gulf Coast Thursday and rain to the East Coast by Saturday.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december"
+    },
     {
       "id": "cbs-2026-11-25-thanksgiving-wind-snow-parade",
       "published": "2026-11-25T09:34:00-05:00",
@@ -60,36 +90,6 @@
       "summary": "A storm arriving late Wednesday may pull in enough cold air to change rain to wet snow or a wintry mix in parts of Illinois, Indiana, Ohio and Michigan, most likely Thursday afternoon and night. Highways like I-70, I-75 and I-94 and airports in Chicago, Detroit and Cleveland could see delays.",
       "source": "FOX Weather",
       "url": "https://www.foxweather.com/weather-news/thanksgiving-storm-could-bring-snow-heavy-rain-midwest-millions-travel-holiday"
-    },
-    {
-      "id": "sciam-2026-11-22-record-hot-day",
-      "published": "2026-11-22T20:19:00+00:00",
-      "tag": "Science",
-      "icon": "🔬",
-      "title": "Earth logs its most abnormally hot day on record",
-      "summary": "Preliminary Copernicus data show the globe ran 2.12°C above the preindustrial average on Nov. 20. Scientists point to human-caused warming plus a powerful, still-growing El Niño, and say more days above 2°C are likely in the coming months.",
-      "source": "Scientific American",
-      "url": "https://www.yahoo.com/news/science/articles/earth-just-saw-most-anomalously-201900464.html"
-    },
-    {
-      "id": "foxweather-2026-11-22-west-coast-storm-train",
-      "published": "2026-11-22T07:30:00-05:00",
-      "tag": "Rain",
-      "icon": "🌧️",
-      "title": "Storm after storm to bring rain and feet of mountain snow to the West this week",
-      "summary": "A string of storms starts Tuesday with rain from Washington into Northern California, adding to flooding in already soaked areas. The Sierra Nevada, Cascades and Rockies could get feet of snow, and coastal flood alerts cover the Bay Area and Southern California. Flight delays are expected at Seattle-Tacoma and San Francisco airports.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/relentless-storm-train-takes-aim-west-coast-thanksgiving-travel-delays"
-    },
-    {
-      "id": "weathercom-2026-11-22-macys-parade-weather-history",
-      "published": "2026-11-22T07:00:00-05:00",
-      "tag": "Forecast",
-      "icon": "🎈",
-      "title": "A century of Macy's parade weather, from snow to balloon-grounding wind",
-      "summary": "With the 100th Macy's parade days away, The Weather Channel looked back at its weather extremes: 1971 was the only year every balloon stayed grounded, 1989 brought 4.4 inches of snow, and 2018 was the coldest at 17 degrees. Strong gusts in 1997 led to the city's balloon wind limits. This year's outlook hints at a cold, wet morning.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/11/22/news/weather/macys-thanksgiving-parade-weather-history"
     }
   ]
 }
