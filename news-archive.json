@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "foxweather-2026-11-23-west-coast-king-tide-flooding",
+      "published": "2026-11-23T21:06:00-05:00",
+      "tag": "Flood",
+      "icon": "🌊",
+      "title": "King tides and Pacific storms could bring historic flooding to the Bay Area",
+      "summary": "Full-moon king tides plus onshore winds and waves could push West Coast water levels toward record territory, peaking Wednesday. Around San Francisco Bay, water could rise 3 feet above normally dry ground, putting parts of SFO at risk. Coastal Flood Warnings run through Thursday.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/historic-coastal-flooding-threat-looms-over-west-coast-thanksgiving-travel-begins"
+    },
+    {
+      "id": "weathercom-2026-11-23-east-coast-thanksgiving-storm",
+      "published": "2026-11-23T10:00:00-05:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Fast-moving East Coast storm to bring wind, rain and flooding on Thanksgiving",
+      "summary": "A coastal storm will push up the East Coast from Wednesday into Friday, with peak impacts in much of the Northeast on Thanksgiving Day. Many areas could see 1 to 4 inches of rain and gusts over 50 mph, while king tides could worsen coastal flooding, especially around Charleston, South Carolina.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/11/23/holiday/thanksgiving/east-coast-thanksgiving-storm-wind-rain-flooding"
+    },
+    {
+      "id": "foxweather-2026-11-23-midwest-thanksgiving-snow",
+      "published": "2026-11-23T04:19:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Thanksgiving storm could turn rain to wet snow in parts of the Midwest",
+      "summary": "A storm arriving late Wednesday may pull in enough cold air to change rain to wet snow or a wintry mix in parts of Illinois, Indiana, Ohio and Michigan, most likely Thursday afternoon and night. Highways like I-70, I-75 and I-94 and airports in Chicago, Detroit and Cleveland could see delays.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/thanksgiving-storm-could-bring-snow-heavy-rain-midwest-millions-travel-holiday"
+    },
+    {
       "id": "sciam-2026-11-22-record-hot-day",
       "published": "2026-11-22T20:19:00+00:00",
       "tag": "Science",
