@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "cbs-2026-11-25-thanksgiving-wind-snow-parade",
+      "published": "2026-11-25T09:34:00-05:00",
+      "tag": "Storm",
+      "icon": "🎈",
+      "title": "Wind threatens 100th Macy's parade balloons as snow aims at St. Louis",
+      "summary": "Over 44 million people were under alerts Wednesday, with gusts up to 70 mph possible from South Carolina to Massachusetts. Illinois and Missouri face up to 6 inches of snow, 9 in spots. In New York, balloons are grounded if winds reach 23 mph sustained or gust to 34 mph.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/maps-thanksgiving-storms-disrupt-holiday-festivities-travel/"
+    },
+    {
+      "id": "abc7sf-2026-11-24-sf-november-tide-record",
+      "published": "2026-11-24T12:58:00-08:00",
+      "tag": "Flood",
+      "icon": "🌊",
+      "title": "King tides push San Francisco water to a record November high",
+      "summary": "The Crissy Field tide gauge hit 8.23 feet Tuesday morning, topping the November mark of 7.97 feet set in 1982, the National Weather Service said. Wednesday's high tide could reach 8.5 feet, so more records may fall.",
+      "source": "ABC7 San Francisco",
+      "url": "https://abc7news.com/live-updates/live-bay-area-weather-updates-san-francisco-recovers-severe-flooding-more-storms-king-tides-coming-northern-california/20069742/entry/20076052/"
+    },
+    {
+      "id": "weathercom-2026-11-24-thanksgiving-travel-delays",
+      "published": "2026-11-24T06:30:00-05:00",
+      "tag": "Forecast",
+      "icon": "✈️",
+      "title": "Thanksgiving travel: Northeast airports brace for big delays as storms hit both coasts",
+      "summary": "Rain spreads across the Southeast on Wednesday, then heavy rain and strong gusts reach the mid-Atlantic and Northeast on Thanksgiving Day, when significant delays are expected at all of the region's hub airports. The Pacific Northwest stays wet with mountain snow, and Saturday looks like a decent travel day for most.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/11/24/holiday/thanksgiving/thanksgiving-travel-weather-forecast-us-storms"
+    },
+    {
       "id": "foxweather-2026-11-23-west-coast-king-tide-flooding",
       "published": "2026-11-23T21:06:00-05:00",
       "tag": "Flood",

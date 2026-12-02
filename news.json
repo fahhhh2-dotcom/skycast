@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-01T10:39:20-06:00",
+  "updated": "2026-12-02T10:46:19-06:00",
   "articles": [
+    {
+      "id": "weathercom-2026-12-02-socal-flooding-aftermath",
+      "published": "2026-12-02T09:23:00-05:00",
+      "tag": "Flood",
+      "icon": "🌊",
+      "title": "SoCal storm leaves one man missing after record rain and mudslides",
+      "summary": "A debris flow struck a Ventura County home, and a 72-year-old man is missing and presumed dead. Downtown Los Angeles got 3.61 inches of rain in under 24 hours, more than a month's worth, while Thousand Oaks topped 10 inches. Crews pulled people from the Santa Clara River and from a semi that fell off a freeway bridge.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/02/news/weather/southern-california-storm-flooding-mudslides-missing"
+    },
+    {
+      "id": "guardian-2026-12-01-el-nino-climate-study",
+      "published": "2026-12-01T16:54:00+00:00",
+      "tag": "Climate",
+      "icon": "🔬",
+      "title": "Study: Warming made this year's strong El Niño about six times more likely",
+      "summary": "University of Melbourne researchers, writing in Environmental Research Letters, found human-caused warming made the current El Niño about six times more likely and stronger. An event this strong was once roughly a 1-in-2,000-year occurrence; now it is closer to 1-in-300. The 2026-27 El Niño hasn't peaked and is forecast to be the strongest on record.",
+      "source": "The Guardian",
+      "url": "https://www.aol.co.uk/articles/global-heating-makes-current-el-130101000.html"
+    },
     {
       "id": "ap-2026-12-01-socal-flash-flooding",
       "published": "2026-12-01T10:56:48-05:00",
@@ -32,6 +52,16 @@
       "url": "https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/"
     },
     {
+      "id": "fox9-2026-11-30-twin-cities-warmest-fall",
+      "published": "2026-11-30T18:02:00+00:00",
+      "tag": "Local",
+      "icon": "🍂",
+      "title": "Twin Cities on track for warmest fall in records going back to 1872",
+      "summary": "FOX 9 says September through November in Minneapolis-St. Paul averaged about 56 degrees, warmer than any fall since records began in 1872. Five of the last six falls now rank among the 10 warmest. The warmth brings less snow cover, a shorter lake ice season and a longer wildfire risk.",
+      "source": "FOX 9",
+      "url": "https://www.yahoo.com/news/weather-news/articles/minnesota-weather-twin-cities-experienced-180213424.html"
+    },
+    {
       "id": "aldotcom-2026-11-30-hurricane-season-ends",
       "published": "2026-11-30T06:01:00-06:00",
       "tag": "Hurricane",
@@ -60,36 +90,6 @@
       "summary": "More than 32 million people, including in Los Angeles and San Diego, face a Level 3 of 4 flash flood risk starting Monday night, with 2 to 3 inches of rain likely and up to 7 inches in spots. The storm then heads east, bringing severe storm chances to the Gulf Coast Thursday and rain to the East Coast by Saturday.",
       "source": "FOX Weather",
       "url": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december"
-    },
-    {
-      "id": "cbs-2026-11-25-thanksgiving-wind-snow-parade",
-      "published": "2026-11-25T09:34:00-05:00",
-      "tag": "Storm",
-      "icon": "🎈",
-      "title": "Wind threatens 100th Macy's parade balloons as snow aims at St. Louis",
-      "summary": "Over 44 million people were under alerts Wednesday, with gusts up to 70 mph possible from South Carolina to Massachusetts. Illinois and Missouri face up to 6 inches of snow, 9 in spots. In New York, balloons are grounded if winds reach 23 mph sustained or gust to 34 mph.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/maps-thanksgiving-storms-disrupt-holiday-festivities-travel/"
-    },
-    {
-      "id": "abc7sf-2026-11-24-sf-november-tide-record",
-      "published": "2026-11-24T12:58:00-08:00",
-      "tag": "Flood",
-      "icon": "🌊",
-      "title": "King tides push San Francisco water to a record November high",
-      "summary": "The Crissy Field tide gauge hit 8.23 feet Tuesday morning, topping the November mark of 7.97 feet set in 1982, the National Weather Service said. Wednesday's high tide could reach 8.5 feet, so more records may fall.",
-      "source": "ABC7 San Francisco",
-      "url": "https://abc7news.com/live-updates/live-bay-area-weather-updates-san-francisco-recovers-severe-flooding-more-storms-king-tides-coming-northern-california/20069742/entry/20076052/"
-    },
-    {
-      "id": "weathercom-2026-11-24-thanksgiving-travel-delays",
-      "published": "2026-11-24T06:30:00-05:00",
-      "tag": "Forecast",
-      "icon": "✈️",
-      "title": "Thanksgiving travel: Northeast airports brace for big delays as storms hit both coasts",
-      "summary": "Rain spreads across the Southeast on Wednesday, then heavy rain and strong gusts reach the mid-Atlantic and Northeast on Thanksgiving Day, when significant delays are expected at all of the region's hub airports. The Pacific Northwest stays wet with mountain snow, and Saturday looks like a decent travel day for most.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/11/24/holiday/thanksgiving/thanksgiving-travel-weather-forecast-us-storms"
     }
   ]
 }
