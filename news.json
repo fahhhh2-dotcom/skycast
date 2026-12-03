@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-02T10:46:19-06:00",
+  "updated": "2026-12-03T10:52:00-06:00",
   "articles": [
+    {
+      "id": "foxweather-2026-12-03-ventura-animals",
+      "published": "2026-12-03T07:57:00-05:00",
+      "tag": "Flood",
+      "icon": "🌊",
+      "title": "Ventura County flooding kills 267 animals after levee breach",
+      "summary": "Ventura County Animal Services says 267 of 1,772 animals at a property in Camarillo died when a levee broke during Tuesday's record rain. Camarillo got 5 inches of rain that day, smashing its old daily record of 2.03 inches.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/267-animals-killed-flooding-ventura-county-california-december-2026"
+    },
+    {
+      "id": "weathercom-2026-12-03-south-tornadoes",
+      "published": "2026-12-03T05:47:00-05:00",
+      "tag": "Tornado",
+      "icon": "🌪️",
+      "title": "Strong tornadoes possible from East Texas to Mississippi today",
+      "summary": "The storm that flooded Southern California is now in the South. Severe storms with possible strong tornadoes, hail and damaging winds could hit areas including Houston, Shreveport and Jackson on Thursday. On Friday the Southeast faces the greatest severe risk, with rain spreading from Minnesota to New York.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/03/forecast/national/severe-storms-texas-cross-country-california"
+    },
+    {
+      "id": "afp-2026-12-03-november-2c",
+      "published": "2026-12-03T06:47:36+05:00",
+      "tag": "Climate",
+      "icon": "🌡️",
+      "title": "November becomes first month on record above 2°C of warming",
+      "summary": "An AFP analysis of preliminary Copernicus data puts November 2026 at 2.05°C above pre-industrial levels, the biggest monthly anomaly on record. A strong El Niño helped drive the heat. The Paris goals are measured over decades, not single months.",
+      "source": "AFP",
+      "url": "https://www.dawn.com/news/2048696/study-finds-world-crossed-2c-warming-threshold-last-month"
+    },
     {
       "id": "weathercom-2026-12-02-socal-flooding-aftermath",
       "published": "2026-12-02T09:23:00-05:00",
@@ -60,36 +90,6 @@
       "summary": "FOX 9 says September through November in Minneapolis-St. Paul averaged about 56 degrees, warmer than any fall since records began in 1872. Five of the last six falls now rank among the 10 warmest. The warmth brings less snow cover, a shorter lake ice season and a longer wildfire risk.",
       "source": "FOX 9",
       "url": "https://www.yahoo.com/news/weather-news/articles/minnesota-weather-twin-cities-experienced-180213424.html"
-    },
-    {
-      "id": "aldotcom-2026-11-30-hurricane-season-ends",
-      "published": "2026-11-30T06:01:00-06:00",
-      "tag": "Hurricane",
-      "icon": "🌀",
-      "title": "Hurricane season ends with just one Atlantic hurricane, the fewest since 1925",
-      "summary": "The Atlantic produced 10 named storms but only one hurricane, Isaias, which hit near Destin, Florida, on Oct. 9 and was blamed for nine deaths. Meanwhile, the combined eastern and central Pacific had its most active season on record, which was tied to one of the strongest El Niños on record.",
-      "source": "AL.com",
-      "url": "https://www.yahoo.com/news/weather-news/articles/hurricane-season-2026-ends-today-120111133.html"
-    },
-    {
-      "id": "abcnews-2026-11-29-post-holiday-wind-rain",
-      "published": "2026-11-29T12:41:00-05:00",
-      "tag": "Wind",
-      "icon": "💨",
-      "title": "Strong winds and rain greet travelers heading home after Thanksgiving",
-      "summary": "Wind alerts stretched from New Mexico to Georgia on Sunday, after gusts topped 60 mph in parts of the southern High Plains. Soaking rain was set to sweep the East Coast Sunday night into Monday, with colder air arriving Tuesday.",
-      "source": "ABC News",
-      "url": "https://abcnews.com/US/post-holiday-travelers-face-rough-ride-home-stormy/story?id=138512483"
-    },
-    {
-      "id": "foxweather-2026-11-28-socal-flash-flood-storm",
-      "published": "2026-11-28T12:57:00-05:00",
-      "tag": "Flood",
-      "icon": "🌧️",
-      "title": "Southern California faces flash flood threat as cross-country storm kicks off December",
-      "summary": "More than 32 million people, including in Los Angeles and San Diego, face a Level 3 of 4 flash flood risk starting Monday night, with 2 to 3 inches of rain likely and up to 7 inches in spots. The storm then heads east, bringing severe storm chances to the Gulf Coast Thursday and rain to the East Coast by Saturday.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december"
     }
   ]
 }
