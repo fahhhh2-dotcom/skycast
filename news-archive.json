@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "weathercom-2026-12-01-cross-country-storm-east",
+      "published": "2026-12-01T05:27:00-05:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "After California, the storm heads east with severe weather and rain by Friday",
+      "summary": "The storm moves into the Four Corners Wednesday with heavy rain and mountain snow, then reaches the Plains and Mississippi Valley Thursday, when severe storms are possible along the Gulf Coast. By Friday, rain and storms could reach millions in the East, with the severe risk shifting to the Southeast.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/01/forecast/national/cross-country-storm-southern-california-monday-forecast-this-week"
+    },
+    {
+      "id": "icn-2026-11-30-global-2c-week",
+      "published": "2026-11-30T23:40:32+00:00",
+      "tag": "Climate",
+      "icon": "🌡️",
+      "title": "Earth stays 2°C above pre-industrial levels for a full week, a first",
+      "summary": "Copernicus data show global average temperatures stayed above the 2°C mark from Nov. 19 through Nov. 28, the longest such streak on record. November is on track to be the warmest on record. Scientists point to a strong El Niño on top of climate change, but note the Paris goal is a long-term average.",
+      "source": "Inside Climate News",
+      "url": "https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/"
+    },
+    {
+      "id": "fox9-2026-11-30-twin-cities-warmest-fall",
+      "published": "2026-11-30T18:02:00+00:00",
+      "tag": "Local",
+      "icon": "🍂",
+      "title": "Twin Cities on track for warmest fall in records going back to 1872",
+      "summary": "FOX 9 says September through November in Minneapolis-St. Paul averaged about 56 degrees, warmer than any fall since records began in 1872. Five of the last six falls now rank among the 10 warmest. The warmth brings less snow cover, a shorter lake ice season and a longer wildfire risk.",
+      "source": "FOX 9",
+      "url": "https://www.yahoo.com/news/weather-news/articles/minnesota-weather-twin-cities-experienced-180213424.html"
+    },
+    {
       "id": "aldotcom-2026-11-30-hurricane-season-ends",
       "published": "2026-11-30T06:01:00-06:00",
       "tag": "Hurricane",

@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-03T10:52:00-06:00",
+  "updated": "2026-12-04T10:39:40-06:00",
   "articles": [
+    {
+      "id": "foxweather-2026-12-04-alabama-tornado-storm-east",
+      "published": "2026-12-04T09:58:00-05:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Tornado hits Alabama's Baldwin County as storm heads for the East Coast",
+      "summary": "A radar-confirmed tornado touched down early Friday near Silverhill, Alabama, knocking down power poles and cutting power to about 4,000 meters, with no injuries reported. The storm brings damaging wind and flash flood risks from Mississippi to North Carolina Friday, then rain across the East into Saturday.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/deadly-cross-country-storm-severe-rain-flood-east"
+    },
+    {
+      "id": "weathercom-2026-12-04-south-severe-weekend",
+      "published": "2026-12-04T05:30:00-05:00",
+      "tag": "Tornado",
+      "icon": "🌪️",
+      "title": "Two rounds of severe storms and tornadoes target the South this weekend",
+      "summary": "A new storm could bring a couple of strong tornadoes, big hail and damaging winds Saturday from northern Texas into Oklahoma, Arkansas and northwest Louisiana, including Dallas-Fort Worth, Little Rock and Shreveport. More severe storms are possible Sunday across parts of the Southeast, perhaps reaching the Ohio Valley.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes"
+    },
+    {
+      "id": "accuweather-2026-12-03-denver-rockies-weekend-snow",
+      "published": "2026-12-03T11:13:00-06:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Weekend snowstorm could snarl travel in Denver and the Rockies",
+      "summary": "Denver could get 3 to 6 inches Saturday into Saturday night, with up to 8 inches in Cheyenne and Colorado Springs and a foot or more in parts of the mountains. Road closures and flight delays are possible. It follows Denver's first measurable snow Thursday, the second-latest on record.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/winter-weather/weekend-snowstorm-poised-to-snarl-travel-in-denver-and-the-rockies/1968555"
+    },
     {
       "id": "foxweather-2026-12-03-ventura-animals",
       "published": "2026-12-03T07:57:00-05:00",
@@ -60,36 +90,6 @@
       "summary": "Heavy rain reached Southern California early Tuesday, and forecasters said Los Angeles, Ventura and southern Santa Barbara counties could see up to 6 inches. Flash flood warnings covered areas near the Santa Monica Mountains, including Malibu and Calabasas. A few hundred homeowners in wildfire burn scars were ordered to evacuate.",
       "source": "AP",
       "url": "https://www.pbs.org/newshour/nation/storm-starts-pounding-southern-california-with-potential-for-deadly-flash-flooding"
-    },
-    {
-      "id": "weathercom-2026-12-01-cross-country-storm-east",
-      "published": "2026-12-01T05:27:00-05:00",
-      "tag": "Storm",
-      "icon": "⛈️",
-      "title": "After California, the storm heads east with severe weather and rain by Friday",
-      "summary": "The storm moves into the Four Corners Wednesday with heavy rain and mountain snow, then reaches the Plains and Mississippi Valley Thursday, when severe storms are possible along the Gulf Coast. By Friday, rain and storms could reach millions in the East, with the severe risk shifting to the Southeast.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/01/forecast/national/cross-country-storm-southern-california-monday-forecast-this-week"
-    },
-    {
-      "id": "icn-2026-11-30-global-2c-week",
-      "published": "2026-11-30T23:40:32+00:00",
-      "tag": "Climate",
-      "icon": "🌡️",
-      "title": "Earth stays 2°C above pre-industrial levels for a full week, a first",
-      "summary": "Copernicus data show global average temperatures stayed above the 2°C mark from Nov. 19 through Nov. 28, the longest such streak on record. November is on track to be the warmest on record. Scientists point to a strong El Niño on top of climate change, but note the Paris goal is a long-term average.",
-      "source": "Inside Climate News",
-      "url": "https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/"
-    },
-    {
-      "id": "fox9-2026-11-30-twin-cities-warmest-fall",
-      "published": "2026-11-30T18:02:00+00:00",
-      "tag": "Local",
-      "icon": "🍂",
-      "title": "Twin Cities on track for warmest fall in records going back to 1872",
-      "summary": "FOX 9 says September through November in Minneapolis-St. Paul averaged about 56 degrees, warmer than any fall since records began in 1872. Five of the last six falls now rank among the 10 warmest. The warmth brings less snow cover, a shorter lake ice season and a longer wildfire risk.",
-      "source": "FOX 9",
-      "url": "https://www.yahoo.com/news/weather-news/articles/minnesota-weather-twin-cities-experienced-180213424.html"
     }
   ]
 }
