@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-04T10:39:40-06:00",
+  "updated": "2026-12-05T10:39:39-06:00",
   "articles": [
+    {
+      "id": "foxweather-2026-12-05-south-tornado-threat",
+      "published": "2026-12-05T06:44:00-05:00",
+      "tag": "Tornado",
+      "icon": "🌪️",
+      "title": "After tornadoes in Mississippi and Georgia, a second storm targets Dallas and the South",
+      "summary": "Tornadoes damaged parts of Mississippi and Georgia on Friday and early Saturday, including Clinton, Mississippi. A second storm brings a Level 3 of 5 severe risk to North Texas, southern Oklahoma and southwest Arkansas Saturday night. On Sunday the threat moves to Mississippi, Alabama, Tennessee, Kentucky and northwest Georgia.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/cross-country-storm-threatens-texas-south-rare-winter-severe-weather-threat-strong-tornadoes-weekend"
+    },
     {
       "id": "foxweather-2026-12-04-alabama-tornado-storm-east",
       "published": "2026-12-04T09:58:00-05:00",
@@ -22,6 +32,16 @@
       "url": "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes"
     },
     {
+      "id": "foxweather-2026-12-03-december-warmth-lake-erie",
+      "published": "2026-12-03T19:16:00-05:00",
+      "tag": "Heat",
+      "icon": "☀️",
+      "title": "Record December warmth for the East as Lake Erie hits its warmest December reading",
+      "summary": "More than 270 million Americans were set for above-normal temperatures Friday, with nearly 30 daily highs possibly tied or broken through Saturday from the Gulf Coast to New York. Lake Erie reached 50 degrees, its warmest December water temperature on record. A cold front should end the warm spell late Sunday.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/december-warmup-millions-americans-record-highs-east"
+    },
+    {
       "id": "accuweather-2026-12-03-denver-rockies-weekend-snow",
       "published": "2026-12-03T11:13:00-06:00",
       "tag": "Snow",
@@ -30,6 +50,16 @@
       "summary": "Denver could get 3 to 6 inches Saturday into Saturday night, with up to 8 inches in Cheyenne and Colorado Springs and a foot or more in parts of the mountains. Road closures and flight delays are possible. It follows Denver's first measurable snow Thursday, the second-latest on record.",
       "source": "AccuWeather",
       "url": "https://www.accuweather.com/en/winter-weather/weekend-snowstorm-poised-to-snarl-travel-in-denver-and-the-rockies/1968555"
+    },
+    {
+      "id": "climatecentral-2026-12-03-rainfall-attribution",
+      "published": "2026-12-03T12:00:00-05:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "New method links climate change to heavy rain and snow events almost in real time",
+      "summary": "Climate Central scientists studied 147 extreme rain and snow events around the world. Climate change likely made 45% of them more intense and 35% more likely. Their new method, published in Environmental Research: Climate, could let scientists judge climate change's role in such events every day instead of weeks later.",
+      "source": "Climate Central",
+      "url": "https://www.climatecentral.org/press-release-rainfall-attribution"
     },
     {
       "id": "foxweather-2026-12-03-ventura-animals",
@@ -60,36 +90,6 @@
       "summary": "An AFP analysis of preliminary Copernicus data puts November 2026 at 2.05°C above pre-industrial levels, the biggest monthly anomaly on record. A strong El Niño helped drive the heat. The Paris goals are measured over decades, not single months.",
       "source": "AFP",
       "url": "https://www.dawn.com/news/2048696/study-finds-world-crossed-2c-warming-threshold-last-month"
-    },
-    {
-      "id": "weathercom-2026-12-02-socal-flooding-aftermath",
-      "published": "2026-12-02T09:23:00-05:00",
-      "tag": "Flood",
-      "icon": "🌊",
-      "title": "SoCal storm leaves one man missing after record rain and mudslides",
-      "summary": "A debris flow struck a Ventura County home, and a 72-year-old man is missing and presumed dead. Downtown Los Angeles got 3.61 inches of rain in under 24 hours, more than a month's worth, while Thousand Oaks topped 10 inches. Crews pulled people from the Santa Clara River and from a semi that fell off a freeway bridge.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/02/news/weather/southern-california-storm-flooding-mudslides-missing"
-    },
-    {
-      "id": "guardian-2026-12-01-el-nino-climate-study",
-      "published": "2026-12-01T16:54:00+00:00",
-      "tag": "Climate",
-      "icon": "🔬",
-      "title": "Study: Warming made this year's strong El Niño about six times more likely",
-      "summary": "University of Melbourne researchers, writing in Environmental Research Letters, found human-caused warming made the current El Niño about six times more likely and stronger. An event this strong was once roughly a 1-in-2,000-year occurrence; now it is closer to 1-in-300. The 2026-27 El Niño hasn't peaked and is forecast to be the strongest on record.",
-      "source": "The Guardian",
-      "url": "https://www.aol.co.uk/articles/global-heating-makes-current-el-130101000.html"
-    },
-    {
-      "id": "ap-2026-12-01-socal-flash-flooding",
-      "published": "2026-12-01T10:56:48-05:00",
-      "tag": "Flood",
-      "icon": "🌊",
-      "title": "Powerful storm hits Southern California, raising fears of deadly flash floods",
-      "summary": "Heavy rain reached Southern California early Tuesday, and forecasters said Los Angeles, Ventura and southern Santa Barbara counties could see up to 6 inches. Flash flood warnings covered areas near the Santa Monica Mountains, including Malibu and Calabasas. A few hundred homeowners in wildfire burn scars were ordered to evacuate.",
-      "source": "AP",
-      "url": "https://www.pbs.org/newshour/nation/storm-starts-pounding-southern-california-with-potential-for-deadly-flash-flooding"
     }
   ]
 }

@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "weathercom-2026-12-02-socal-flooding-aftermath",
+      "published": "2026-12-02T09:23:00-05:00",
+      "tag": "Flood",
+      "icon": "🌊",
+      "title": "SoCal storm leaves one man missing after record rain and mudslides",
+      "summary": "A debris flow struck a Ventura County home, and a 72-year-old man is missing and presumed dead. Downtown Los Angeles got 3.61 inches of rain in under 24 hours, more than a month's worth, while Thousand Oaks topped 10 inches. Crews pulled people from the Santa Clara River and from a semi that fell off a freeway bridge.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/02/news/weather/southern-california-storm-flooding-mudslides-missing"
+    },
+    {
+      "id": "guardian-2026-12-01-el-nino-climate-study",
+      "published": "2026-12-01T16:54:00+00:00",
+      "tag": "Climate",
+      "icon": "🔬",
+      "title": "Study: Warming made this year's strong El Niño about six times more likely",
+      "summary": "University of Melbourne researchers, writing in Environmental Research Letters, found human-caused warming made the current El Niño about six times more likely and stronger. An event this strong was once roughly a 1-in-2,000-year occurrence; now it is closer to 1-in-300. The 2026-27 El Niño hasn't peaked and is forecast to be the strongest on record.",
+      "source": "The Guardian",
+      "url": "https://www.aol.co.uk/articles/global-heating-makes-current-el-130101000.html"
+    },
+    {
+      "id": "ap-2026-12-01-socal-flash-flooding",
+      "published": "2026-12-01T10:56:48-05:00",
+      "tag": "Flood",
+      "icon": "🌊",
+      "title": "Powerful storm hits Southern California, raising fears of deadly flash floods",
+      "summary": "Heavy rain reached Southern California early Tuesday, and forecasters said Los Angeles, Ventura and southern Santa Barbara counties could see up to 6 inches. Flash flood warnings covered areas near the Santa Monica Mountains, including Malibu and Calabasas. A few hundred homeowners in wildfire burn scars were ordered to evacuate.",
+      "source": "AP",
+      "url": "https://www.pbs.org/newshour/nation/storm-starts-pounding-southern-california-with-potential-for-deadly-flash-flooding"
+    },
+    {
       "id": "weathercom-2026-12-01-cross-country-storm-east",
       "published": "2026-12-01T05:27:00-05:00",
       "tag": "Storm",
