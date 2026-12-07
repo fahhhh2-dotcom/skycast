@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-06T10:39:22-06:00",
+  "updated": "2026-12-07T10:46:35-06:00",
   "articles": [
+    {
+      "id": "weathercom-2026-12-07-siloam-springs-ef3",
+      "published": "2026-12-07T07:34:00-05:00",
+      "tag": "Tornado",
+      "icon": "🌪️",
+      "title": "Arkansas tornado rated EF3 as the South counts 30 tornado reports",
+      "summary": "The twister that hit Siloam Springs early Sunday was an EF3 that damaged or destroyed more than 200 homes and businesses and hurt more than two dozen people. The mayor says no one in the city died. There have been 30 tornado reports since Friday, including one Sunday in Tuskegee, Alabama, that damaged homes and the police department.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/07/news/weather/severe-storms-tornado-impacts-siloam-springs-arkansas"
+    },
+    {
+      "id": "weathercom-2026-12-06-oklahoma-record-hail",
+      "published": "2026-12-06T19:00:00-05:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Hailstone about 6 inches wide is Oklahoma's largest ever found in December",
+      "summary": "Saturday night's storms dropped giant hail on the Oklahoma City area. One stone recovered in Edmond measured about 6 inches across, easily the biggest December hail in Oklahoma, based on NOAA's storm database.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/07/storms/severe/severe-weather-forecast-south-tornadoes"
+    },
+    {
+      "id": "suntimes-2026-12-06-chicago-no-snow-record",
+      "published": "2026-12-06T16:26:00-06:00",
+      "tag": "Climate",
+      "icon": "☀️",
+      "title": "Still no snow: Chicago breaks its record for the latest first snowfall",
+      "summary": "Chicago has now waited longer for its first snow than ever before, passing the old mark of Dec. 5, 1999. Forecasters point to this season's very strong El Niño, which can bring milder winters. A few flakes are possible Thursday, but that isn't certain.",
+      "source": "Chicago Sun-Times",
+      "url": "https://chicago.suntimes.com/weather/2026/12/06/chicago-no-snow-record-super-el-nino-weather"
+    },
     {
       "id": "abcnews-2026-12-06-siloam-springs-tornado",
       "published": "2026-12-06T11:10:00-05:00",
@@ -60,36 +90,6 @@
       "summary": "A new storm could bring a couple of strong tornadoes, big hail and damaging winds Saturday from northern Texas into Oklahoma, Arkansas and northwest Louisiana, including Dallas-Fort Worth, Little Rock and Shreveport. More severe storms are possible Sunday across parts of the Southeast, perhaps reaching the Ohio Valley.",
       "source": "The Weather Channel",
       "url": "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes"
-    },
-    {
-      "id": "foxweather-2026-12-03-december-warmth-lake-erie",
-      "published": "2026-12-03T19:16:00-05:00",
-      "tag": "Heat",
-      "icon": "☀️",
-      "title": "Record December warmth for the East as Lake Erie hits its warmest December reading",
-      "summary": "More than 270 million Americans were set for above-normal temperatures Friday, with nearly 30 daily highs possibly tied or broken through Saturday from the Gulf Coast to New York. Lake Erie reached 50 degrees, its warmest December water temperature on record. A cold front should end the warm spell late Sunday.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/december-warmup-millions-americans-record-highs-east"
-    },
-    {
-      "id": "accuweather-2026-12-03-denver-rockies-weekend-snow",
-      "published": "2026-12-03T11:13:00-06:00",
-      "tag": "Snow",
-      "icon": "🌨️",
-      "title": "Weekend snowstorm could snarl travel in Denver and the Rockies",
-      "summary": "Denver could get 3 to 6 inches Saturday into Saturday night, with up to 8 inches in Cheyenne and Colorado Springs and a foot or more in parts of the mountains. Road closures and flight delays are possible. It follows Denver's first measurable snow Thursday, the second-latest on record.",
-      "source": "AccuWeather",
-      "url": "https://www.accuweather.com/en/winter-weather/weekend-snowstorm-poised-to-snarl-travel-in-denver-and-the-rockies/1968555"
-    },
-    {
-      "id": "climatecentral-2026-12-03-rainfall-attribution",
-      "published": "2026-12-03T12:00:00-05:00",
-      "tag": "Science",
-      "icon": "🔬",
-      "title": "New method links climate change to heavy rain and snow events almost in real time",
-      "summary": "Climate Central scientists studied 147 extreme rain and snow events around the world. Climate change likely made 45% of them more intense and 35% more likely. Their new method, published in Environmental Research: Climate, could let scientists judge climate change's role in such events every day instead of weeks later.",
-      "source": "Climate Central",
-      "url": "https://www.climatecentral.org/press-release-rainfall-attribution"
     }
   ]
 }

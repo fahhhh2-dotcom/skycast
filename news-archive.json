@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "foxweather-2026-12-03-december-warmth-lake-erie",
+      "published": "2026-12-03T19:16:00-05:00",
+      "tag": "Heat",
+      "icon": "☀️",
+      "title": "Record December warmth for the East as Lake Erie hits its warmest December reading",
+      "summary": "More than 270 million Americans were set for above-normal temperatures Friday, with nearly 30 daily highs possibly tied or broken through Saturday from the Gulf Coast to New York. Lake Erie reached 50 degrees, its warmest December water temperature on record. A cold front should end the warm spell late Sunday.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/december-warmup-millions-americans-record-highs-east"
+    },
+    {
+      "id": "accuweather-2026-12-03-denver-rockies-weekend-snow",
+      "published": "2026-12-03T11:13:00-06:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Weekend snowstorm could snarl travel in Denver and the Rockies",
+      "summary": "Denver could get 3 to 6 inches Saturday into Saturday night, with up to 8 inches in Cheyenne and Colorado Springs and a foot or more in parts of the mountains. Road closures and flight delays are possible. It follows Denver's first measurable snow Thursday, the second-latest on record.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/winter-weather/weekend-snowstorm-poised-to-snarl-travel-in-denver-and-the-rockies/1968555"
+    },
+    {
+      "id": "climatecentral-2026-12-03-rainfall-attribution",
+      "published": "2026-12-03T12:00:00-05:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "New method links climate change to heavy rain and snow events almost in real time",
+      "summary": "Climate Central scientists studied 147 extreme rain and snow events around the world. Climate change likely made 45% of them more intense and 35% more likely. Their new method, published in Environmental Research: Climate, could let scientists judge climate change's role in such events every day instead of weeks later.",
+      "source": "Climate Central",
+      "url": "https://www.climatecentral.org/press-release-rainfall-attribution"
+    },
+    {
       "id": "foxweather-2026-12-03-ventura-animals",
       "published": "2026-12-03T07:57:00-05:00",
       "tag": "Flood",
