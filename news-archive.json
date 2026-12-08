@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "foxweather-2026-12-05-south-tornado-threat",
+      "published": "2026-12-05T06:44:00-05:00",
+      "tag": "Tornado",
+      "icon": "🌪️",
+      "title": "After tornadoes in Mississippi and Georgia, a second storm targets Dallas and the South",
+      "summary": "Tornadoes damaged parts of Mississippi and Georgia on Friday and early Saturday, including Clinton, Mississippi. A second storm brings a Level 3 of 5 severe risk to North Texas, southern Oklahoma and southwest Arkansas Saturday night. On Sunday the threat moves to Mississippi, Alabama, Tennessee, Kentucky and northwest Georgia.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/cross-country-storm-threatens-texas-south-rare-winter-severe-weather-threat-strong-tornadoes-weekend"
+    },
+    {
+      "id": "foxweather-2026-12-04-alabama-tornado-storm-east",
+      "published": "2026-12-04T09:58:00-05:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Tornado hits Alabama's Baldwin County as storm heads for the East Coast",
+      "summary": "A radar-confirmed tornado touched down early Friday near Silverhill, Alabama, knocking down power poles and cutting power to about 4,000 meters, with no injuries reported. The storm brings damaging wind and flash flood risks from Mississippi to North Carolina Friday, then rain across the East into Saturday.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/deadly-cross-country-storm-severe-rain-flood-east"
+    },
+    {
+      "id": "weathercom-2026-12-04-south-severe-weekend",
+      "published": "2026-12-04T05:30:00-05:00",
+      "tag": "Tornado",
+      "icon": "🌪️",
+      "title": "Two rounds of severe storms and tornadoes target the South this weekend",
+      "summary": "A new storm could bring a couple of strong tornadoes, big hail and damaging winds Saturday from northern Texas into Oklahoma, Arkansas and northwest Louisiana, including Dallas-Fort Worth, Little Rock and Shreveport. More severe storms are possible Sunday across parts of the Southeast, perhaps reaching the Ohio Valley.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes"
+    },
+    {
       "id": "foxweather-2026-12-03-december-warmth-lake-erie",
       "published": "2026-12-03T19:16:00-05:00",
       "tag": "Heat",

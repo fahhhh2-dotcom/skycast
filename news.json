@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-07T10:46:35-06:00",
+  "updated": "2026-12-08T10:39:38-06:00",
   "articles": [
+    {
+      "id": "alaskasnewssource-2026-12-07-arctic-report-card",
+      "published": "2026-12-07T21:00:00-09:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "Yearly Arctic climate report carries on without NOAA's support",
+      "summary": "The 2026 Arctic Report Card was set for release Tuesday, even though NOAA told contributors in August it would stop supporting it. This year's edition has 94 authors from 11 countries. Lead editor Rick Thoman says the American Geophysical Union took over many of NOAA's jobs.",
+      "source": "Alaska's News Source",
+      "url": "https://www.webcenterfairbanks.com/2026/12/08/arctic-report-card-be-published-without-noaa-support/"
+    },
+    {
+      "id": "accuweather-2026-12-07-chimney-rock-flooding",
+      "published": "2026-12-07T12:41:00-06:00",
+      "tag": "Flood",
+      "icon": "🌊",
+      "title": "Flooding washes out part of Main Street in Chimney Rock, North Carolina",
+      "summary": "Weekend rain brought new flooding to western North Carolina, which is still rebuilding after Hurricane Helene. The Broad River carried away part of Chimney Rock's Main Street, closing U.S. 64/74 both ways. In Burke County, one fire department measured 4.5 inches of rain in 24 hours.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/weather-news/floodwaters-rip-apart-highway-in-helene-scarred-chimney-rock/1969836"
+    },
+    {
+      "id": "accuweather-2026-12-07-southeast-rain-appalachian-snow",
+      "published": "2026-12-07T11:27:00-06:00",
+      "tag": "Rain",
+      "icon": "🌧️",
+      "title": "Gulf storm to soak the Southeast as wet snow eyes the Appalachians",
+      "summary": "Rain and thunderstorms are expected from the Gulf Coast to the coastal Carolinas Wednesday into Thursday. Separately, colder air could turn rain to wet snow in the mountains from western New York to North Carolina Thursday night into Friday. Some higher ridges may get a few inches.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/weather-forecasts/more-rain-to-soak-southeast-snow-may-coat-appalachians-this-week/1969838"
+    },
     {
       "id": "weathercom-2026-12-07-siloam-springs-ef3",
       "published": "2026-12-07T07:34:00-05:00",
@@ -60,36 +90,6 @@
       "summary": "A warmer storm arrives by Tuesday, and a stronger one reaches the coast by Wednesday night. Coastal areas and western foothills could get 2 to 4 inches of rain, with localized flooding possible. Colder air with the second storm should bring heavy snow and tough travel to the Washington Cascades.",
       "source": "AccuWeather",
       "url": "https://accuweather.com/en/weather-forecasts/multiple-atmospheric-river-events-to-unleash-rain-snow-across-pacific-northwest/1969448"
-    },
-    {
-      "id": "foxweather-2026-12-05-south-tornado-threat",
-      "published": "2026-12-05T06:44:00-05:00",
-      "tag": "Tornado",
-      "icon": "🌪️",
-      "title": "After tornadoes in Mississippi and Georgia, a second storm targets Dallas and the South",
-      "summary": "Tornadoes damaged parts of Mississippi and Georgia on Friday and early Saturday, including Clinton, Mississippi. A second storm brings a Level 3 of 5 severe risk to North Texas, southern Oklahoma and southwest Arkansas Saturday night. On Sunday the threat moves to Mississippi, Alabama, Tennessee, Kentucky and northwest Georgia.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/cross-country-storm-threatens-texas-south-rare-winter-severe-weather-threat-strong-tornadoes-weekend"
-    },
-    {
-      "id": "foxweather-2026-12-04-alabama-tornado-storm-east",
-      "published": "2026-12-04T09:58:00-05:00",
-      "tag": "Storm",
-      "icon": "⛈️",
-      "title": "Tornado hits Alabama's Baldwin County as storm heads for the East Coast",
-      "summary": "A radar-confirmed tornado touched down early Friday near Silverhill, Alabama, knocking down power poles and cutting power to about 4,000 meters, with no injuries reported. The storm brings damaging wind and flash flood risks from Mississippi to North Carolina Friday, then rain across the East into Saturday.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/deadly-cross-country-storm-severe-rain-flood-east"
-    },
-    {
-      "id": "weathercom-2026-12-04-south-severe-weekend",
-      "published": "2026-12-04T05:30:00-05:00",
-      "tag": "Tornado",
-      "icon": "🌪️",
-      "title": "Two rounds of severe storms and tornadoes target the South this weekend",
-      "summary": "A new storm could bring a couple of strong tornadoes, big hail and damaging winds Saturday from northern Texas into Oklahoma, Arkansas and northwest Louisiana, including Dallas-Fort Worth, Little Rock and Shreveport. More severe storms are possible Sunday across parts of the Southeast, perhaps reaching the Ohio Valley.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes"
     }
   ]
 }
