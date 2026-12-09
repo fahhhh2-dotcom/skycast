@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-08T10:39:38-06:00",
+  "updated": "2026-12-09T10:39:09-06:00",
   "articles": [
+    {
+      "id": "fox13seattle-2026-12-08-wa-power-outages",
+      "published": "2026-12-08T12:09:00-08:00",
+      "tag": "Wind",
+      "icon": "💨",
+      "title": "Wind and rain knock out power to thousands in western Washington",
+      "summary": "Gusty winds and rain returned Tuesday, and Puget Sound Energy alone reported more than 22,000 customers without power by early afternoon. A stronger atmospheric river was expected early Wednesday with heavy rain and possible local river flooding.",
+      "source": "FOX 13 Seattle",
+      "url": "https://www.fox13seattle.com/news/tracking-power-outages-western-wa"
+    },
+    {
+      "id": "foxweather-2026-12-08-great-lakes-cold-snow",
+      "published": "2026-12-08T13:46:00-05:00",
+      "tag": "Cold",
+      "icon": "🥶",
+      "title": "Colder air could finally bring snow chances to the Great Lakes next week",
+      "summary": "After a record-warm fall, Minneapolis and Erie, Pennsylvania, set records for their latest first snow, and Cleveland is still waiting. Highs in the low 30s are forecast across the Great Lakes and Ohio Valley next week, with 20% to 40% odds of snow in the eastern snowbelt.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/great-lakes-cold-snow-warm-start-super-el-nino-winter"
+    },
+    {
+      "id": "weathercom-2026-12-08-warmest-year",
+      "published": "2026-12-08T09:31:00-05:00",
+      "tag": "Climate",
+      "icon": "🌡️",
+      "title": "NOAA data shows 2026 is on track to be the warmest year on record in the U.S.",
+      "summary": "From January through November, the Lower 48 ran more than 4°F above the 20th-century average, the warmest such stretch in records back to 1895. That is about 1°F ahead of 2024's record pace, and 21 states have been record-warm so far this year.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/08/news/climate/2026-americas-warmest-year-record"
+    },
     {
       "id": "alaskasnewssource-2026-12-07-arctic-report-card",
       "published": "2026-12-07T21:00:00-09:00",
@@ -60,36 +90,6 @@
       "summary": "Chicago has now waited longer for its first snow than ever before, passing the old mark of Dec. 5, 1999. Forecasters point to this season's very strong El Niño, which can bring milder winters. A few flakes are possible Thursday, but that isn't certain.",
       "source": "Chicago Sun-Times",
       "url": "https://chicago.suntimes.com/weather/2026/12/06/chicago-no-snow-record-super-el-nino-weather"
-    },
-    {
-      "id": "abcnews-2026-12-06-siloam-springs-tornado",
-      "published": "2026-12-06T11:10:00-05:00",
-      "tag": "Tornado",
-      "icon": "🌪️",
-      "title": "Tornado hits Siloam Springs, Arkansas, injuring people and damaging property",
-      "summary": "A confirmed tornado struck Siloam Springs early Sunday, with most of the damage on the city's west side. Police report injuries but no deaths. Tornadoes were also spotted in Texas and Oklahoma. Sunday's greatest severe storm risk runs from northeastern Mississippi to northern Georgia and up to central Kentucky.",
-      "source": "ABC News",
-      "url": "https://abcnews.com/US/severe-weather-heads-east-after-tornadoes-hit-south/story?id=138701454"
-    },
-    {
-      "id": "foxweather-2026-12-06-east-coast-storm-monday",
-      "published": "2026-12-06T11:08:00-05:00",
-      "tag": "Rain",
-      "icon": "🌧️",
-      "title": "Heavy rain and gusty storms could slow Monday's commute along I-95",
-      "summary": "The storm that hit the South reaches the East Coast on Monday. Heavy rain is forecast for the Appalachians, Mid-Atlantic and New England, and a line of thunderstorms could bring damaging wind gusts before it fades. The morning drive along the I-95 corridor could be affected.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/cross-country-storm-east-coast-rain-wind-tornado-threat"
-    },
-    {
-      "id": "accuweather-2026-12-05-pacific-northwest-rivers",
-      "published": "2026-12-05T09:54:00-06:00",
-      "tag": "Snow",
-      "icon": "🌨️",
-      "title": "Two Pacific storms to bring rain and Cascade snow to the Northwest this week",
-      "summary": "A warmer storm arrives by Tuesday, and a stronger one reaches the coast by Wednesday night. Coastal areas and western foothills could get 2 to 4 inches of rain, with localized flooding possible. Colder air with the second storm should bring heavy snow and tough travel to the Washington Cascades.",
-      "source": "AccuWeather",
-      "url": "https://accuweather.com/en/weather-forecasts/multiple-atmospheric-river-events-to-unleash-rain-snow-across-pacific-northwest/1969448"
     }
   ]
 }
