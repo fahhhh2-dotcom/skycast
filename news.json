@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-09T10:39:09-06:00",
+  "updated": "2026-12-10T10:38:37-06:00",
   "articles": [
+    {
+      "id": "accuweather-2026-12-09-gulf-coast-rain-st-johns",
+      "published": "2026-12-09T18:05:00+00:00",
+      "tag": "Rain",
+      "icon": "🌧️",
+      "title": "Weekend Gulf storm could flood Gulf Coast cities and worsen Florida river flooding",
+      "summary": "A new storm is set to bring heavy rain from eastern Texas and Louisiana to the Southeast from Friday night into early next week, with street flooding possible in Houston, New Orleans, Mobile and Pensacola. Florida's slow-draining St. Johns River, already flooded after record November rain, could see major flooding last through Christmas in places.",
+      "source": "AccuWeather",
+      "url": "https://www.yahoo.com/news/weather-news/articles/heavy-rain-could-flood-gulf-180512502.html"
+    },
     {
       "id": "fox13seattle-2026-12-08-wa-power-outages",
       "published": "2026-12-08T12:09:00-08:00",
@@ -10,6 +20,26 @@
       "summary": "Gusty winds and rain returned Tuesday, and Puget Sound Energy alone reported more than 22,000 customers without power by early afternoon. A stronger atmospheric river was expected early Wednesday with heavy rain and possible local river flooding.",
       "source": "FOX 13 Seattle",
       "url": "https://www.fox13seattle.com/news/tracking-power-outages-western-wa"
+    },
+    {
+      "id": "accuweather-2026-12-08-east-coldest-air-first-freeze",
+      "published": "2026-12-08T11:41:00-08:00",
+      "tag": "Cold",
+      "icon": "🥶",
+      "title": "Philadelphia sets latest-first-freeze record as the season's coldest air nears the East",
+      "summary": "Philadelphia's airport made it past Dec. 6 without hitting 32°F, a new record, and New York's Central Park and Reagan National are still waiting for a freeze. The coldest air of the season may reach the central and eastern U.S. next week, though the first storm should bring mostly rain.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/winter-weather/will-the-east-get-snow-next-week-as-the-seasons-coldest-air-arrives/1970624"
+    },
+    {
+      "id": "npr-2026-12-08-arctic-report-card-findings",
+      "published": "2026-12-08T14:00:00-05:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "Arctic Report Card: record-low sea ice peak and big Greenland ice loss",
+      "summary": "The new Arctic Report Card, finished with help from the American Geophysical Union after NOAA dropped support, says the Arctic keeps warming faster than anywhere else. This year's peak sea ice extent was the lowest since satellite records began in 1979, and Greenland lost about 228 gigatons of ice in 2026.",
+      "source": "NPR",
+      "url": "https://www.wunc.org/2026-12-08/trump-cut-funding-for-an-arctic-climate-report-scientists-produced-it-anyway"
     },
     {
       "id": "foxweather-2026-12-08-great-lakes-cold-snow",
@@ -60,36 +90,6 @@
       "summary": "Rain and thunderstorms are expected from the Gulf Coast to the coastal Carolinas Wednesday into Thursday. Separately, colder air could turn rain to wet snow in the mountains from western New York to North Carolina Thursday night into Friday. Some higher ridges may get a few inches.",
       "source": "AccuWeather",
       "url": "https://www.accuweather.com/en/weather-forecasts/more-rain-to-soak-southeast-snow-may-coat-appalachians-this-week/1969838"
-    },
-    {
-      "id": "weathercom-2026-12-07-siloam-springs-ef3",
-      "published": "2026-12-07T07:34:00-05:00",
-      "tag": "Tornado",
-      "icon": "🌪️",
-      "title": "Arkansas tornado rated EF3 as the South counts 30 tornado reports",
-      "summary": "The twister that hit Siloam Springs early Sunday was an EF3 that damaged or destroyed more than 200 homes and businesses and hurt more than two dozen people. The mayor says no one in the city died. There have been 30 tornado reports since Friday, including one Sunday in Tuskegee, Alabama, that damaged homes and the police department.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/07/news/weather/severe-storms-tornado-impacts-siloam-springs-arkansas"
-    },
-    {
-      "id": "weathercom-2026-12-06-oklahoma-record-hail",
-      "published": "2026-12-06T19:00:00-05:00",
-      "tag": "Storm",
-      "icon": "⛈️",
-      "title": "Hailstone about 6 inches wide is Oklahoma's largest ever found in December",
-      "summary": "Saturday night's storms dropped giant hail on the Oklahoma City area. One stone recovered in Edmond measured about 6 inches across, easily the biggest December hail in Oklahoma, based on NOAA's storm database.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/07/storms/severe/severe-weather-forecast-south-tornadoes"
-    },
-    {
-      "id": "suntimes-2026-12-06-chicago-no-snow-record",
-      "published": "2026-12-06T16:26:00-06:00",
-      "tag": "Climate",
-      "icon": "☀️",
-      "title": "Still no snow: Chicago breaks its record for the latest first snowfall",
-      "summary": "Chicago has now waited longer for its first snow than ever before, passing the old mark of Dec. 5, 1999. Forecasters point to this season's very strong El Niño, which can bring milder winters. A few flakes are possible Thursday, but that isn't certain.",
-      "source": "Chicago Sun-Times",
-      "url": "https://chicago.suntimes.com/weather/2026/12/06/chicago-no-snow-record-super-el-nino-weather"
     }
   ]
 }
