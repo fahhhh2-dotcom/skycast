@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "alaskasnewssource-2026-12-07-arctic-report-card",
+      "published": "2026-12-07T21:00:00-09:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "Yearly Arctic climate report carries on without NOAA's support",
+      "summary": "The 2026 Arctic Report Card was set for release Tuesday, even though NOAA told contributors in August it would stop supporting it. This year's edition has 94 authors from 11 countries. Lead editor Rick Thoman says the American Geophysical Union took over many of NOAA's jobs.",
+      "source": "Alaska's News Source",
+      "url": "https://www.webcenterfairbanks.com/2026/12/08/arctic-report-card-be-published-without-noaa-support/"
+    },
+    {
+      "id": "accuweather-2026-12-07-chimney-rock-flooding",
+      "published": "2026-12-07T12:41:00-06:00",
+      "tag": "Flood",
+      "icon": "🌊",
+      "title": "Flooding washes out part of Main Street in Chimney Rock, North Carolina",
+      "summary": "Weekend rain brought new flooding to western North Carolina, which is still rebuilding after Hurricane Helene. The Broad River carried away part of Chimney Rock's Main Street, closing U.S. 64/74 both ways. In Burke County, one fire department measured 4.5 inches of rain in 24 hours.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/weather-news/floodwaters-rip-apart-highway-in-helene-scarred-chimney-rock/1969836"
+    },
+    {
+      "id": "accuweather-2026-12-07-southeast-rain-appalachian-snow",
+      "published": "2026-12-07T11:27:00-06:00",
+      "tag": "Rain",
+      "icon": "🌧️",
+      "title": "Gulf storm to soak the Southeast as wet snow eyes the Appalachians",
+      "summary": "Rain and thunderstorms are expected from the Gulf Coast to the coastal Carolinas Wednesday into Thursday. Separately, colder air could turn rain to wet snow in the mountains from western New York to North Carolina Thursday night into Friday. Some higher ridges may get a few inches.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/weather-forecasts/more-rain-to-soak-southeast-snow-may-coat-appalachians-this-week/1969838"
+    },
+    {
       "id": "weathercom-2026-12-07-siloam-springs-ef3",
       "published": "2026-12-07T07:34:00-05:00",
       "tag": "Tornado",

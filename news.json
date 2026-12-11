@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-10T10:38:37-06:00",
+  "updated": "2026-12-11T10:38:29-06:00",
   "articles": [
+    {
+      "id": "accuweather-2026-12-10-mid-december-storm",
+      "published": "2026-12-10T12:17:00-05:00",
+      "tag": "Storm",
+      "icon": "🌧️",
+      "title": "Mid-December storm to bring East Coast rain and wind, plus a narrow Midwest snow band",
+      "summary": "A storm strengthening near the Gulf this weekend will turn north, with the Northeast's heaviest rain due Monday into early Tuesday. Gusty onshore winds could cause scattered power outages along the Atlantic coast up to New England. A narrow snow band may drop several inches from the southern Plains to the Great Lakes, possibly including St. Louis.",
+      "source": "AccuWeather",
+      "url": "https://www.yahoo.com/news/weather-news/articles/major-mid-december-storm-brewing-171704297.html"
+    },
+    {
+      "id": "foxweather-2026-12-10-pnw-atmospheric-river-snow",
+      "published": "2026-12-10T11:47:00-05:00",
+      "tag": "Snow",
+      "icon": "🏔️",
+      "title": "Atmospheric river soaks western Washington and buries Cascade passes in snow",
+      "summary": "Parts of western Washington have picked up more than 6 inches of rain since Sunday, with flash-flood risk on the Olympic Peninsula. Winter storm warnings cover the Washington and Oregon Cascades through Friday, where major passes could get up to a foot of snow and whiteouts. Conditions should ease on Saturday.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/atmospheric-river-pacific-northwest-december-2026-snow"
+    },
+    {
+      "id": "weathercom-2026-12-10-super-el-nino-record-odds",
+      "published": "2026-12-10T10:00:00-05:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "NOAA: Super El Niño now has about a 1-in-4 shot at record strength",
+      "summary": "NOAA's latest outlook puts the odds of this El Niño becoming the strongest on record at about 1 in 4, down from roughly 60% in October. It is expected to peak in early 2027 and weaken in spring. NOAA also says 21 states had their warmest autumn in 132 years of records.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/10/news/weather/super-el-nino-record-noaa"
+    },
     {
       "id": "accuweather-2026-12-09-gulf-coast-rain-st-johns",
       "published": "2026-12-09T18:05:00+00:00",
@@ -60,36 +90,6 @@
       "summary": "From January through November, the Lower 48 ran more than 4°F above the 20th-century average, the warmest such stretch in records back to 1895. That is about 1°F ahead of 2024's record pace, and 21 states have been record-warm so far this year.",
       "source": "The Weather Channel",
       "url": "https://weather.com/2026/12/08/news/climate/2026-americas-warmest-year-record"
-    },
-    {
-      "id": "alaskasnewssource-2026-12-07-arctic-report-card",
-      "published": "2026-12-07T21:00:00-09:00",
-      "tag": "Science",
-      "icon": "🔬",
-      "title": "Yearly Arctic climate report carries on without NOAA's support",
-      "summary": "The 2026 Arctic Report Card was set for release Tuesday, even though NOAA told contributors in August it would stop supporting it. This year's edition has 94 authors from 11 countries. Lead editor Rick Thoman says the American Geophysical Union took over many of NOAA's jobs.",
-      "source": "Alaska's News Source",
-      "url": "https://www.webcenterfairbanks.com/2026/12/08/arctic-report-card-be-published-without-noaa-support/"
-    },
-    {
-      "id": "accuweather-2026-12-07-chimney-rock-flooding",
-      "published": "2026-12-07T12:41:00-06:00",
-      "tag": "Flood",
-      "icon": "🌊",
-      "title": "Flooding washes out part of Main Street in Chimney Rock, North Carolina",
-      "summary": "Weekend rain brought new flooding to western North Carolina, which is still rebuilding after Hurricane Helene. The Broad River carried away part of Chimney Rock's Main Street, closing U.S. 64/74 both ways. In Burke County, one fire department measured 4.5 inches of rain in 24 hours.",
-      "source": "AccuWeather",
-      "url": "https://www.accuweather.com/en/weather-news/floodwaters-rip-apart-highway-in-helene-scarred-chimney-rock/1969836"
-    },
-    {
-      "id": "accuweather-2026-12-07-southeast-rain-appalachian-snow",
-      "published": "2026-12-07T11:27:00-06:00",
-      "tag": "Rain",
-      "icon": "🌧️",
-      "title": "Gulf storm to soak the Southeast as wet snow eyes the Appalachians",
-      "summary": "Rain and thunderstorms are expected from the Gulf Coast to the coastal Carolinas Wednesday into Thursday. Separately, colder air could turn rain to wet snow in the mountains from western New York to North Carolina Thursday night into Friday. Some higher ridges may get a few inches.",
-      "source": "AccuWeather",
-      "url": "https://www.accuweather.com/en/weather-forecasts/more-rain-to-soak-southeast-snow-may-coat-appalachians-this-week/1969838"
     }
   ]
 }
