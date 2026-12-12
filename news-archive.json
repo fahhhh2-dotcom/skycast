@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "npr-2026-12-08-arctic-report-card-findings",
+      "published": "2026-12-08T14:00:00-05:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "Arctic Report Card: record-low sea ice peak and big Greenland ice loss",
+      "summary": "The new Arctic Report Card, finished with help from the American Geophysical Union after NOAA dropped support, says the Arctic keeps warming faster than anywhere else. This year's peak sea ice extent was the lowest since satellite records began in 1979, and Greenland lost about 228 gigatons of ice in 2026.",
+      "source": "NPR",
+      "url": "https://www.wunc.org/2026-12-08/trump-cut-funding-for-an-arctic-climate-report-scientists-produced-it-anyway"
+    },
+    {
+      "id": "foxweather-2026-12-08-great-lakes-cold-snow",
+      "published": "2026-12-08T13:46:00-05:00",
+      "tag": "Cold",
+      "icon": "🥶",
+      "title": "Colder air could finally bring snow chances to the Great Lakes next week",
+      "summary": "After a record-warm fall, Minneapolis and Erie, Pennsylvania, set records for their latest first snow, and Cleveland is still waiting. Highs in the low 30s are forecast across the Great Lakes and Ohio Valley next week, with 20% to 40% odds of snow in the eastern snowbelt.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/great-lakes-cold-snow-warm-start-super-el-nino-winter"
+    },
+    {
+      "id": "weathercom-2026-12-08-warmest-year",
+      "published": "2026-12-08T09:31:00-05:00",
+      "tag": "Climate",
+      "icon": "🌡️",
+      "title": "NOAA data shows 2026 is on track to be the warmest year on record in the U.S.",
+      "summary": "From January through November, the Lower 48 ran more than 4°F above the 20th-century average, the warmest such stretch in records back to 1895. That is about 1°F ahead of 2024's record pace, and 21 states have been record-warm so far this year.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/08/news/climate/2026-americas-warmest-year-record"
+    },
+    {
       "id": "alaskasnewssource-2026-12-07-arctic-report-card",
       "published": "2026-12-07T21:00:00-09:00",
       "tag": "Science",

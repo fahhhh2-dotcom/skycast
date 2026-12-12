@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-11T10:38:29-06:00",
+  "updated": "2026-12-12T10:38:59-06:00",
   "articles": [
+    {
+      "id": "weathercom-2026-12-12-midwest-first-snow",
+      "published": "2026-12-12T07:37:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "First snow of the season possible Monday for parts of the Midwest",
+      "summary": "Snow should spread from the Ozarks into the Great Lakes Sunday night into Monday, with totals mostly under 6 inches from northwest Arkansas to Lower Michigan, including St. Louis and parts of metro Detroit. Detroit and South Bend, Indiana, have yet to see measurable snow this season, and Cleveland, Toledo and Erie just had their first snowless autumns on record.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/12/forecast/national/midwest-first-snow-of-season-indiana-michigan"
+    },
+    {
+      "id": "weathercom-2026-12-12-white-christmas-outlook",
+      "published": "2026-12-12T07:21:00-05:00",
+      "tag": "Forecast",
+      "icon": "🎄",
+      "title": "White Christmas odds look low for much of the North this year",
+      "summary": "An early outlook gives much of the northern U.S. a below-average chance of at least 1 inch of snow on the ground Christmas morning, while parts of the West look better. Mid-to-late December should run warmer than usual for much of the country, but a busier pattern in Christmas week could still bring snow to some areas.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/12/holiday/christmas/white-christmas-forecast-el-nino-2026"
+    },
     {
       "id": "accuweather-2026-12-10-mid-december-storm",
       "published": "2026-12-10T12:17:00-05:00",
@@ -32,6 +52,16 @@
       "url": "https://weather.com/2026/12/10/news/weather/super-el-nino-record-noaa"
     },
     {
+      "id": "abc-2026-12-09-warmest-november-noaa",
+      "published": "2026-12-09T22:00:00-05:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "NOAA: November 2026 was Earth's warmest November by a wide margin",
+      "summary": "NOAA says last month beat the old November record from 2023, and its 2.93°F departure above the 20th-century average is the largest of any month on record. It was also the 50th straight warmer-than-average November. Fall was the warmest on record for the contiguous U.S. and the Northern Hemisphere.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/US/earth-experienced-warmest-november-record-noaa/story?id=138793613"
+    },
+    {
       "id": "accuweather-2026-12-09-gulf-coast-rain-st-johns",
       "published": "2026-12-09T18:05:00+00:00",
       "tag": "Rain",
@@ -60,36 +90,6 @@
       "summary": "Philadelphia's airport made it past Dec. 6 without hitting 32°F, a new record, and New York's Central Park and Reagan National are still waiting for a freeze. The coldest air of the season may reach the central and eastern U.S. next week, though the first storm should bring mostly rain.",
       "source": "AccuWeather",
       "url": "https://www.accuweather.com/en/winter-weather/will-the-east-get-snow-next-week-as-the-seasons-coldest-air-arrives/1970624"
-    },
-    {
-      "id": "npr-2026-12-08-arctic-report-card-findings",
-      "published": "2026-12-08T14:00:00-05:00",
-      "tag": "Science",
-      "icon": "🔬",
-      "title": "Arctic Report Card: record-low sea ice peak and big Greenland ice loss",
-      "summary": "The new Arctic Report Card, finished with help from the American Geophysical Union after NOAA dropped support, says the Arctic keeps warming faster than anywhere else. This year's peak sea ice extent was the lowest since satellite records began in 1979, and Greenland lost about 228 gigatons of ice in 2026.",
-      "source": "NPR",
-      "url": "https://www.wunc.org/2026-12-08/trump-cut-funding-for-an-arctic-climate-report-scientists-produced-it-anyway"
-    },
-    {
-      "id": "foxweather-2026-12-08-great-lakes-cold-snow",
-      "published": "2026-12-08T13:46:00-05:00",
-      "tag": "Cold",
-      "icon": "🥶",
-      "title": "Colder air could finally bring snow chances to the Great Lakes next week",
-      "summary": "After a record-warm fall, Minneapolis and Erie, Pennsylvania, set records for their latest first snow, and Cleveland is still waiting. Highs in the low 30s are forecast across the Great Lakes and Ohio Valley next week, with 20% to 40% odds of snow in the eastern snowbelt.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/great-lakes-cold-snow-warm-start-super-el-nino-winter"
-    },
-    {
-      "id": "weathercom-2026-12-08-warmest-year",
-      "published": "2026-12-08T09:31:00-05:00",
-      "tag": "Climate",
-      "icon": "🌡️",
-      "title": "NOAA data shows 2026 is on track to be the warmest year on record in the U.S.",
-      "summary": "From January through November, the Lower 48 ran more than 4°F above the 20th-century average, the warmest such stretch in records back to 1895. That is about 1°F ahead of 2024's record pace, and 21 states have been record-warm so far this year.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/08/news/climate/2026-americas-warmest-year-record"
     }
   ]
 }
