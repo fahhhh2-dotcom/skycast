@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "fox13seattle-2026-12-08-wa-power-outages",
+      "published": "2026-12-08T12:09:00-08:00",
+      "tag": "Wind",
+      "icon": "💨",
+      "title": "Wind and rain knock out power to thousands in western Washington",
+      "summary": "Gusty winds and rain returned Tuesday, and Puget Sound Energy alone reported more than 22,000 customers without power by early afternoon. A stronger atmospheric river was expected early Wednesday with heavy rain and possible local river flooding.",
+      "source": "FOX 13 Seattle",
+      "url": "https://www.fox13seattle.com/news/tracking-power-outages-western-wa"
+    },
+    {
+      "id": "accuweather-2026-12-08-east-coldest-air-first-freeze",
+      "published": "2026-12-08T11:41:00-08:00",
+      "tag": "Cold",
+      "icon": "🥶",
+      "title": "Philadelphia sets latest-first-freeze record as the season's coldest air nears the East",
+      "summary": "Philadelphia's airport made it past Dec. 6 without hitting 32°F, a new record, and New York's Central Park and Reagan National are still waiting for a freeze. The coldest air of the season may reach the central and eastern U.S. next week, though the first storm should bring mostly rain.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/winter-weather/will-the-east-get-snow-next-week-as-the-seasons-coldest-air-arrives/1970624"
+    },
+    {
       "id": "npr-2026-12-08-arctic-report-card-findings",
       "published": "2026-12-08T14:00:00-05:00",
       "tag": "Science",
