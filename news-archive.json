@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "abc-2026-12-09-warmest-november-noaa",
+      "published": "2026-12-09T22:00:00-05:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "NOAA: November 2026 was Earth's warmest November by a wide margin",
+      "summary": "NOAA says last month beat the old November record from 2023, and its 2.93°F departure above the 20th-century average is the largest of any month on record. It was also the 50th straight warmer-than-average November. Fall was the warmest on record for the contiguous U.S. and the Northern Hemisphere.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/US/earth-experienced-warmest-november-record-noaa/story?id=138793613"
+    },
+    {
+      "id": "accuweather-2026-12-09-gulf-coast-rain-st-johns",
+      "published": "2026-12-09T18:05:00+00:00",
+      "tag": "Rain",
+      "icon": "🌧️",
+      "title": "Weekend Gulf storm could flood Gulf Coast cities and worsen Florida river flooding",
+      "summary": "A new storm is set to bring heavy rain from eastern Texas and Louisiana to the Southeast from Friday night into early next week, with street flooding possible in Houston, New Orleans, Mobile and Pensacola. Florida's slow-draining St. Johns River, already flooded after record November rain, could see major flooding last through Christmas in places.",
+      "source": "AccuWeather",
+      "url": "https://www.yahoo.com/news/weather-news/articles/heavy-rain-could-flood-gulf-180512502.html"
+    },
+    {
       "id": "fox13seattle-2026-12-08-wa-power-outages",
       "published": "2026-12-08T12:09:00-08:00",
       "tag": "Wind",

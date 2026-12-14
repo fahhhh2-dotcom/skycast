@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-13T10:40:41-06:00",
+  "updated": "2026-12-14T10:39:47-06:00",
   "articles": [
+    {
+      "id": "floridatoday-2026-12-14-florida-tornado-flood-alerts",
+      "published": "2026-12-14T08:02:00-05:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Tornado warnings and flood alerts hit Florida as storms sweep the state",
+      "summary": "Storms brought tornado warnings to North Florida early Monday, while watches and flood alerts covered areas home to more than 14 million people. Some spots could see 9 to 11 inches of rain through Tuesday as a front crosses. Behind it, North Florida may get its coldest air of the season, possibly dipping into the upper 20s.",
+      "source": "Florida Today",
+      "url": "https://www.yahoo.com/news/weather-news/articles/tornadoes-heavy-rain-threaten-most-130208006.html"
+    },
+    {
+      "id": "accuweather-2026-12-13-midwest-winter-arrives",
+      "published": "2026-12-13T12:13:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Winter finally arrives in the Midwest with several rounds of snow this week",
+      "summary": "After a record-warm, mostly snowless fall, the Midwest and Great Lakes are turning colder, and Minneapolis saw its first snow Saturday. A passing storm could leave an inch or more from Missouri to Michigan into early Tuesday. Lake-effect snow and another system from the Rockies could follow Wednesday into Thursday.",
+      "source": "AccuWeather",
+      "url": "https://www.yahoo.com/news/weather-news/articles/winter-midwest-finally-sustained-chill-171315668.html"
+    },
     {
       "id": "weathercom-2026-12-13-south-east-storm-severe",
       "published": "2026-12-13T07:44:00-05:00",
@@ -70,26 +90,6 @@
       "summary": "NOAA's latest outlook puts the odds of this El Niño becoming the strongest on record at about 1 in 4, down from roughly 60% in October. It is expected to peak in early 2027 and weaken in spring. NOAA also says 21 states had their warmest autumn in 132 years of records.",
       "source": "The Weather Channel",
       "url": "https://weather.com/2026/12/10/news/weather/super-el-nino-record-noaa"
-    },
-    {
-      "id": "abc-2026-12-09-warmest-november-noaa",
-      "published": "2026-12-09T22:00:00-05:00",
-      "tag": "Science",
-      "icon": "🔬",
-      "title": "NOAA: November 2026 was Earth's warmest November by a wide margin",
-      "summary": "NOAA says last month beat the old November record from 2023, and its 2.93°F departure above the 20th-century average is the largest of any month on record. It was also the 50th straight warmer-than-average November. Fall was the warmest on record for the contiguous U.S. and the Northern Hemisphere.",
-      "source": "ABC News",
-      "url": "https://abcnews.com/US/earth-experienced-warmest-november-record-noaa/story?id=138793613"
-    },
-    {
-      "id": "accuweather-2026-12-09-gulf-coast-rain-st-johns",
-      "published": "2026-12-09T18:05:00+00:00",
-      "tag": "Rain",
-      "icon": "🌧️",
-      "title": "Weekend Gulf storm could flood Gulf Coast cities and worsen Florida river flooding",
-      "summary": "A new storm is set to bring heavy rain from eastern Texas and Louisiana to the Southeast from Friday night into early next week, with street flooding possible in Houston, New Orleans, Mobile and Pensacola. Florida's slow-draining St. Johns River, already flooded after record November rain, could see major flooding last through Christmas in places.",
-      "source": "AccuWeather",
-      "url": "https://www.yahoo.com/news/weather-news/articles/heavy-rain-could-flood-gulf-180512502.html"
     }
   ]
 }
