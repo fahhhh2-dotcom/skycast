@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-14T10:39:47-06:00",
+  "updated": "2026-12-15T10:39:45-06:00",
   "articles": [
+    {
+      "id": "abcnews-2026-12-15-east-coast-storms-new-england-snow",
+      "published": "2026-12-15T16:22:00+00:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Cold front brings East Coast storms Tuesday, then snow for northern New England",
+      "summary": "A cold front crossing the East Tuesday night could bring thunderstorms to the I-95 corridor, with a low severe risk from Raleigh to Philadelphia, while South Florida may get 3 to 5 inches of rain. Temperatures drop Wednesday, when upstate New York and northern New England could see 1 to 3 inches of snow, and up to 6 inches in higher spots.",
+      "source": "ABC News",
+      "url": "https://www.yahoo.com/news/weather-news/articles/major-storm-brings-thunderstorms-snow-162244584.html"
+    },
+    {
+      "id": "foxweather-2026-12-15-indianapolis-first-snow-crash",
+      "published": "2026-12-15T09:43:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "First snow of the season turns deadly on Indianapolis roads",
+      "summary": "Indiana State Police said at least two people died in a 13-vehicle pileup early Tuesday on a ramp from I-69 to I-465 on Indianapolis's south side, one of dozens of crashes. Police said drivers were going too fast for conditions. The city's airport got nearly an inch of snow, while parts of southern Missouri and northwest Arkansas topped 7 inches.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/first-snow-deadly-indianapolis-area-crash-december-2026"
+    },
     {
       "id": "floridatoday-2026-12-14-florida-tornado-flood-alerts",
       "published": "2026-12-14T08:02:00-05:00",
@@ -10,6 +30,16 @@
       "summary": "Storms brought tornado warnings to North Florida early Monday, while watches and flood alerts covered areas home to more than 14 million people. Some spots could see 9 to 11 inches of rain through Tuesday as a front crosses. Behind it, North Florida may get its coldest air of the season, possibly dipping into the upper 20s.",
       "source": "Florida Today",
       "url": "https://www.yahoo.com/news/weather-news/articles/tornadoes-heavy-rain-threaten-most-130208006.html"
+    },
+    {
+      "id": "euronews-2026-12-14-antarctic-ice-shelf-tipping-points",
+      "published": "2026-12-14T07:02:00+01:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "Study: Antarctica's two largest ice shelves could hit tipping points with more warming",
+      "summary": "Research led by the British Antarctic Survey suggests the Ross and Filchner-Ronne ice shelves, which hold back land ice like a cork, could tip at about 4°C and 5.5°C of global warming. Crossing those points could add tens of centimeters of sea level rise over later centuries, but scientists say the shelves can stay stable if emissions fall fast enough.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/14/antarcticas-ice-shelves-could-trigger-irreversible-sea-level-rise-can-we-stop-their-demise"
     },
     {
       "id": "accuweather-2026-12-13-midwest-winter-arrives",
@@ -60,36 +90,6 @@
       "summary": "In an early look ahead, Colorado State University hurricane forecasters say next year's Atlantic season will likely be more active than normal. They expect the very strong El Niño to fade by summer, with neutral or La Niña conditions during the August–October peak, while tropical Atlantic waters are already record-warm for early December. Storm counts come April 8.",
       "source": "Houston Chronicle",
       "url": "https://www.yahoo.com/news/weather-news/articles/super-el-ni-os-legacy-171709950.html"
-    },
-    {
-      "id": "accuweather-2026-12-10-mid-december-storm",
-      "published": "2026-12-10T12:17:00-05:00",
-      "tag": "Storm",
-      "icon": "🌧️",
-      "title": "Mid-December storm to bring East Coast rain and wind, plus a narrow Midwest snow band",
-      "summary": "A storm strengthening near the Gulf this weekend will turn north, with the Northeast's heaviest rain due Monday into early Tuesday. Gusty onshore winds could cause scattered power outages along the Atlantic coast up to New England. A narrow snow band may drop several inches from the southern Plains to the Great Lakes, possibly including St. Louis.",
-      "source": "AccuWeather",
-      "url": "https://www.yahoo.com/news/weather-news/articles/major-mid-december-storm-brewing-171704297.html"
-    },
-    {
-      "id": "foxweather-2026-12-10-pnw-atmospheric-river-snow",
-      "published": "2026-12-10T11:47:00-05:00",
-      "tag": "Snow",
-      "icon": "🏔️",
-      "title": "Atmospheric river soaks western Washington and buries Cascade passes in snow",
-      "summary": "Parts of western Washington have picked up more than 6 inches of rain since Sunday, with flash-flood risk on the Olympic Peninsula. Winter storm warnings cover the Washington and Oregon Cascades through Friday, where major passes could get up to a foot of snow and whiteouts. Conditions should ease on Saturday.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/atmospheric-river-pacific-northwest-december-2026-snow"
-    },
-    {
-      "id": "weathercom-2026-12-10-super-el-nino-record-odds",
-      "published": "2026-12-10T10:00:00-05:00",
-      "tag": "Science",
-      "icon": "🔬",
-      "title": "NOAA: Super El Niño now has about a 1-in-4 shot at record strength",
-      "summary": "NOAA's latest outlook puts the odds of this El Niño becoming the strongest on record at about 1 in 4, down from roughly 60% in October. It is expected to peak in early 2027 and weaken in spring. NOAA also says 21 states had their warmest autumn in 132 years of records.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/10/news/weather/super-el-nino-record-noaa"
     }
   ]
 }

@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "accuweather-2026-12-10-mid-december-storm",
+      "published": "2026-12-10T12:17:00-05:00",
+      "tag": "Storm",
+      "icon": "🌧️",
+      "title": "Mid-December storm to bring East Coast rain and wind, plus a narrow Midwest snow band",
+      "summary": "A storm strengthening near the Gulf this weekend will turn north, with the Northeast's heaviest rain due Monday into early Tuesday. Gusty onshore winds could cause scattered power outages along the Atlantic coast up to New England. A narrow snow band may drop several inches from the southern Plains to the Great Lakes, possibly including St. Louis.",
+      "source": "AccuWeather",
+      "url": "https://www.yahoo.com/news/weather-news/articles/major-mid-december-storm-brewing-171704297.html"
+    },
+    {
+      "id": "foxweather-2026-12-10-pnw-atmospheric-river-snow",
+      "published": "2026-12-10T11:47:00-05:00",
+      "tag": "Snow",
+      "icon": "🏔️",
+      "title": "Atmospheric river soaks western Washington and buries Cascade passes in snow",
+      "summary": "Parts of western Washington have picked up more than 6 inches of rain since Sunday, with flash-flood risk on the Olympic Peninsula. Winter storm warnings cover the Washington and Oregon Cascades through Friday, where major passes could get up to a foot of snow and whiteouts. Conditions should ease on Saturday.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/atmospheric-river-pacific-northwest-december-2026-snow"
+    },
+    {
+      "id": "weathercom-2026-12-10-super-el-nino-record-odds",
+      "published": "2026-12-10T10:00:00-05:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "NOAA: Super El Niño now has about a 1-in-4 shot at record strength",
+      "summary": "NOAA's latest outlook puts the odds of this El Niño becoming the strongest on record at about 1 in 4, down from roughly 60% in October. It is expected to peak in early 2027 and weaken in spring. NOAA also says 21 states had their warmest autumn in 132 years of records.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/10/news/weather/super-el-nino-record-noaa"
+    },
+    {
       "id": "abc-2026-12-09-warmest-november-noaa",
       "published": "2026-12-09T22:00:00-05:00",
       "tag": "Science",
