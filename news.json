@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-15T10:39:45-06:00",
+  "updated": "2026-12-16T10:44:26-06:00",
   "articles": [
+    {
+      "id": "foxweather-2026-12-16-northeast-first-snow",
+      "published": "2026-12-16T07:37:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Wednesday snow could end record-long snowless streaks in the Northeast",
+      "summary": "A coastal low is set to turn rain to wet snow across parts of New York and New England on Wednesday. The highest peaks could top a foot, while some lower towns may get 3 to 4 inches. Burlington, Vermont, is expected to finally end its historic wait for measurable snow.",
+      "source": "FOX Weather",
+      "url": "https://www.aol.com/articles/first-flakes-could-fly-parts-104323000.html"
+    },
+    {
+      "id": "foxweather-2026-12-15-christmas-week-storm",
+      "published": "2026-12-15T20:56:00-05:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Stormy pattern could disrupt Christmas week travel for millions",
+      "summary": "Forecasters see a busy stretch of weather before Christmas, starting in the Pacific Northwest this weekend. A strong storm could bring heavy snow to the Plains, Midwest and Great Lakes next week, while the East looks mild with widespread rain around Christmas Eve and Christmas Day.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
+    },
+    {
+      "id": "fox5sandiego-2026-12-15-california-ocean-heat",
+      "published": "2026-12-15T14:24:00-08:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "NASA: Ocean off California hits record warmth for this time of year",
+      "summary": "NASA data show sea temperatures along California's coast at record highs, with many spots more than 9°F above average on Dec. 9. Scientists blame a strong El Niño, a marine heat wave and long-term warming, which are pushing tropical species north and raising algal bloom risks.",
+      "source": "FOX 5 San Diego",
+      "url": "https://www.yahoo.com/news/science/articles/record-hot-waters-off-california-222406586.html"
+    },
     {
       "id": "abcnews-2026-12-15-east-coast-storms-new-england-snow",
       "published": "2026-12-15T16:22:00+00:00",
@@ -60,36 +90,6 @@
       "summary": "A storm tracking from the Ark-La-Tex toward the Great Lakes will spread rain from the Gulf Coast to New England into Monday, with several inches possible near the Gulf. Forecasters see a level 2 of 5 severe risk near Houston on Sunday and in Florida, including Orlando and Tampa, Sunday and Monday. Northeast wind gusts could reach 50 mph.",
       "source": "The Weather Channel",
       "url": "https://weather.com/2026/12/13/forecast/regional/south-east-weekend-soaker-severe-weather-forecast"
-    },
-    {
-      "id": "weathercom-2026-12-12-midwest-first-snow",
-      "published": "2026-12-12T07:37:00-05:00",
-      "tag": "Snow",
-      "icon": "🌨️",
-      "title": "First snow of the season possible Monday for parts of the Midwest",
-      "summary": "Snow should spread from the Ozarks into the Great Lakes Sunday night into Monday, with totals mostly under 6 inches from northwest Arkansas to Lower Michigan, including St. Louis and parts of metro Detroit. Detroit and South Bend, Indiana, have yet to see measurable snow this season, and Cleveland, Toledo and Erie just had their first snowless autumns on record.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/12/forecast/national/midwest-first-snow-of-season-indiana-michigan"
-    },
-    {
-      "id": "weathercom-2026-12-12-white-christmas-outlook",
-      "published": "2026-12-12T07:21:00-05:00",
-      "tag": "Forecast",
-      "icon": "🎄",
-      "title": "White Christmas odds look low for much of the North this year",
-      "summary": "An early outlook gives much of the northern U.S. a below-average chance of at least 1 inch of snow on the ground Christmas morning, while parts of the West look better. Mid-to-late December should run warmer than usual for much of the country, but a busier pattern in Christmas week could still bring snow to some areas.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/12/holiday/christmas/white-christmas-forecast-el-nino-2026"
-    },
-    {
-      "id": "houstonchronicle-2026-12-11-2027-hurricane-season",
-      "published": "2026-12-11T11:17:00-06:00",
-      "tag": "Hurricane",
-      "icon": "🌀",
-      "title": "Colorado State experts expect a busier-than-normal 2027 hurricane season",
-      "summary": "In an early look ahead, Colorado State University hurricane forecasters say next year's Atlantic season will likely be more active than normal. They expect the very strong El Niño to fade by summer, with neutral or La Niña conditions during the August–October peak, while tropical Atlantic waters are already record-warm for early December. Storm counts come April 8.",
-      "source": "Houston Chronicle",
-      "url": "https://www.yahoo.com/news/weather-news/articles/super-el-ni-os-legacy-171709950.html"
     }
   ]
 }

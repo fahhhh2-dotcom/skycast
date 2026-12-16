@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "weathercom-2026-12-12-midwest-first-snow",
+      "published": "2026-12-12T07:37:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "First snow of the season possible Monday for parts of the Midwest",
+      "summary": "Snow should spread from the Ozarks into the Great Lakes Sunday night into Monday, with totals mostly under 6 inches from northwest Arkansas to Lower Michigan, including St. Louis and parts of metro Detroit. Detroit and South Bend, Indiana, have yet to see measurable snow this season, and Cleveland, Toledo and Erie just had their first snowless autumns on record.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/12/forecast/national/midwest-first-snow-of-season-indiana-michigan"
+    },
+    {
+      "id": "weathercom-2026-12-12-white-christmas-outlook",
+      "published": "2026-12-12T07:21:00-05:00",
+      "tag": "Forecast",
+      "icon": "🎄",
+      "title": "White Christmas odds look low for much of the North this year",
+      "summary": "An early outlook gives much of the northern U.S. a below-average chance of at least 1 inch of snow on the ground Christmas morning, while parts of the West look better. Mid-to-late December should run warmer than usual for much of the country, but a busier pattern in Christmas week could still bring snow to some areas.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/12/holiday/christmas/white-christmas-forecast-el-nino-2026"
+    },
+    {
+      "id": "houstonchronicle-2026-12-11-2027-hurricane-season",
+      "published": "2026-12-11T11:17:00-06:00",
+      "tag": "Hurricane",
+      "icon": "🌀",
+      "title": "Colorado State experts expect a busier-than-normal 2027 hurricane season",
+      "summary": "In an early look ahead, Colorado State University hurricane forecasters say next year's Atlantic season will likely be more active than normal. They expect the very strong El Niño to fade by summer, with neutral or La Niña conditions during the August–October peak, while tropical Atlantic waters are already record-warm for early December. Storm counts come April 8.",
+      "source": "Houston Chronicle",
+      "url": "https://www.yahoo.com/news/weather-news/articles/super-el-ni-os-legacy-171709950.html"
+    },
+    {
       "id": "accuweather-2026-12-10-mid-december-storm",
       "published": "2026-12-10T12:17:00-05:00",
       "tag": "Storm",
