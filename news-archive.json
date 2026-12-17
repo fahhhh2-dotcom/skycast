@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "accuweather-2026-12-13-midwest-winter-arrives",
+      "published": "2026-12-13T12:13:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Winter finally arrives in the Midwest with several rounds of snow this week",
+      "summary": "After a record-warm, mostly snowless fall, the Midwest and Great Lakes are turning colder, and Minneapolis saw its first snow Saturday. A passing storm could leave an inch or more from Missouri to Michigan into early Tuesday. Lake-effect snow and another system from the Rockies could follow Wednesday into Thursday.",
+      "source": "AccuWeather",
+      "url": "https://www.yahoo.com/news/weather-news/articles/winter-midwest-finally-sustained-chill-171315668.html"
+    },
+    {
+      "id": "weathercom-2026-12-13-south-east-storm-severe",
+      "published": "2026-12-13T07:44:00-05:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Storm brings severe-weather risk to Gulf Coast and Florida, gusty winds to the Northeast",
+      "summary": "A storm tracking from the Ark-La-Tex toward the Great Lakes will spread rain from the Gulf Coast to New England into Monday, with several inches possible near the Gulf. Forecasters see a level 2 of 5 severe risk near Houston on Sunday and in Florida, including Orlando and Tampa, Sunday and Monday. Northeast wind gusts could reach 50 mph.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/13/forecast/regional/south-east-weekend-soaker-severe-weather-forecast"
+    },
+    {
       "id": "weathercom-2026-12-12-midwest-first-snow",
       "published": "2026-12-12T07:37:00-05:00",
       "tag": "Snow",

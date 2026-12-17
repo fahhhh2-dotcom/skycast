@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-16T10:44:26-06:00",
+  "updated": "2026-12-17T10:41:03-06:00",
   "articles": [
+    {
+      "id": "foxweather-2026-12-17-midwest-snow-minnesota-crashes",
+      "published": "2026-12-17T08:30:40-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Midwest snow turns deadly in Minnesota as more cities end snowless streaks",
+      "summary": "A fast-moving storm is spreading snow from the Midwest toward New England, with 1 to 3 inches possible in parts of northern Illinois, southern Wisconsin and Michigan. Minnesota State Patrol reported more than 300 crashes on Wednesday that killed three people. Erie, Pa., and Burlington, Vt., set records for their latest first snow.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/snow-midwest-new-england-warm-super-el-nino-winter-2026"
+    },
+    {
+      "id": "kitsapsun-2026-12-16-puget-sound-first-snow",
+      "published": "2026-12-16T15:10:00-08:00",
+      "tag": "Snow",
+      "icon": "❄️",
+      "title": "Puget Sound could see its first snow of the year this weekend",
+      "summary": "The National Weather Service expects heavy mountain snow in the Cascades and Olympics from Thursday through Sunday, peaking at Snoqualmie, Stevens and White passes Saturday morning. Many lowland areas may get a rain and snow mix, with Sunday and Monday the likeliest days for snow around Seattle.",
+      "source": "Kitsap Sun",
+      "url": "https://yahoo.com/news/weather-news/articles/puget-sound-region-could-see-231051404.html"
+    },
     {
       "id": "foxweather-2026-12-16-northeast-first-snow",
       "published": "2026-12-16T07:37:00-05:00",
@@ -70,26 +90,6 @@
       "summary": "Research led by the British Antarctic Survey suggests the Ross and Filchner-Ronne ice shelves, which hold back land ice like a cork, could tip at about 4°C and 5.5°C of global warming. Crossing those points could add tens of centimeters of sea level rise over later centuries, but scientists say the shelves can stay stable if emissions fall fast enough.",
       "source": "Euronews",
       "url": "https://www.euronews.com/2026/12/14/antarcticas-ice-shelves-could-trigger-irreversible-sea-level-rise-can-we-stop-their-demise"
-    },
-    {
-      "id": "accuweather-2026-12-13-midwest-winter-arrives",
-      "published": "2026-12-13T12:13:00-05:00",
-      "tag": "Snow",
-      "icon": "🌨️",
-      "title": "Winter finally arrives in the Midwest with several rounds of snow this week",
-      "summary": "After a record-warm, mostly snowless fall, the Midwest and Great Lakes are turning colder, and Minneapolis saw its first snow Saturday. A passing storm could leave an inch or more from Missouri to Michigan into early Tuesday. Lake-effect snow and another system from the Rockies could follow Wednesday into Thursday.",
-      "source": "AccuWeather",
-      "url": "https://www.yahoo.com/news/weather-news/articles/winter-midwest-finally-sustained-chill-171315668.html"
-    },
-    {
-      "id": "weathercom-2026-12-13-south-east-storm-severe",
-      "published": "2026-12-13T07:44:00-05:00",
-      "tag": "Storm",
-      "icon": "⛈️",
-      "title": "Storm brings severe-weather risk to Gulf Coast and Florida, gusty winds to the Northeast",
-      "summary": "A storm tracking from the Ark-La-Tex toward the Great Lakes will spread rain from the Gulf Coast to New England into Monday, with several inches possible near the Gulf. Forecasters see a level 2 of 5 severe risk near Houston on Sunday and in Florida, including Orlando and Tampa, Sunday and Monday. Northeast wind gusts could reach 50 mph.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/13/forecast/regional/south-east-weekend-soaker-severe-weather-forecast"
     }
   ]
 }
