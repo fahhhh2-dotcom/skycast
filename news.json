@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-17T10:41:03-06:00",
+  "updated": "2026-12-18T10:39:35-06:00",
   "articles": [
+    {
+      "id": "weathercom-2026-12-18-winter-storm-arabella",
+      "published": "2026-12-18T07:00:00-05:00",
+      "tag": "Storm",
+      "icon": "🌨️",
+      "title": "Winter Storm Arabella set to hit the Pacific Northwest with rain, snow and wind",
+      "summary": "An atmospheric river will soak Washington and Oregon this weekend, with a stronger storm following Sunday into Monday and spreading to California and the Rockies. The Cascades, including Snoqualmie and Stevens passes, could get 1 to 3 feet of snow. Localized flooding, power outages and tree damage are possible.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/18/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella"
+    },
+    {
+      "id": "foxweather-2026-12-17-east-coast-turbulence",
+      "published": "2026-12-17T17:40:00-05:00",
+      "tag": "Wind",
+      "icon": "✈️",
+      "title": "Rough air sent flights back to Dulles, and more turbulence may come for Christmas",
+      "summary": "Severe turbulence led several flights leaving Washington Dulles to return Tuesday evening; all landed safely with no injuries reported. Pilots filed over 2,700 turbulence reports along the Atlantic Coast from Monday to Wednesday. Forecasters expect a stronger jet stream from Christmas Eve through Dec. 26, from Texas to Boston.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/east-coast-turbulence-flight-disruptions-rough-air-christmas"
+    },
     {
       "id": "foxweather-2026-12-17-midwest-snow-minnesota-crashes",
       "published": "2026-12-17T08:30:40-05:00",
@@ -70,26 +90,6 @@
       "summary": "Indiana State Police said at least two people died in a 13-vehicle pileup early Tuesday on a ramp from I-69 to I-465 on Indianapolis's south side, one of dozens of crashes. Police said drivers were going too fast for conditions. The city's airport got nearly an inch of snow, while parts of southern Missouri and northwest Arkansas topped 7 inches.",
       "source": "FOX Weather",
       "url": "https://www.foxweather.com/weather-news/first-snow-deadly-indianapolis-area-crash-december-2026"
-    },
-    {
-      "id": "floridatoday-2026-12-14-florida-tornado-flood-alerts",
-      "published": "2026-12-14T08:02:00-05:00",
-      "tag": "Storm",
-      "icon": "⛈️",
-      "title": "Tornado warnings and flood alerts hit Florida as storms sweep the state",
-      "summary": "Storms brought tornado warnings to North Florida early Monday, while watches and flood alerts covered areas home to more than 14 million people. Some spots could see 9 to 11 inches of rain through Tuesday as a front crosses. Behind it, North Florida may get its coldest air of the season, possibly dipping into the upper 20s.",
-      "source": "Florida Today",
-      "url": "https://www.yahoo.com/news/weather-news/articles/tornadoes-heavy-rain-threaten-most-130208006.html"
-    },
-    {
-      "id": "euronews-2026-12-14-antarctic-ice-shelf-tipping-points",
-      "published": "2026-12-14T07:02:00+01:00",
-      "tag": "Science",
-      "icon": "🔬",
-      "title": "Study: Antarctica's two largest ice shelves could hit tipping points with more warming",
-      "summary": "Research led by the British Antarctic Survey suggests the Ross and Filchner-Ronne ice shelves, which hold back land ice like a cork, could tip at about 4°C and 5.5°C of global warming. Crossing those points could add tens of centimeters of sea level rise over later centuries, but scientists say the shelves can stay stable if emissions fall fast enough.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/14/antarcticas-ice-shelves-could-trigger-irreversible-sea-level-rise-can-we-stop-their-demise"
     }
   ]
 }

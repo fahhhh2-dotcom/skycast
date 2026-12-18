@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "floridatoday-2026-12-14-florida-tornado-flood-alerts",
+      "published": "2026-12-14T08:02:00-05:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Tornado warnings and flood alerts hit Florida as storms sweep the state",
+      "summary": "Storms brought tornado warnings to North Florida early Monday, while watches and flood alerts covered areas home to more than 14 million people. Some spots could see 9 to 11 inches of rain through Tuesday as a front crosses. Behind it, North Florida may get its coldest air of the season, possibly dipping into the upper 20s.",
+      "source": "Florida Today",
+      "url": "https://www.yahoo.com/news/weather-news/articles/tornadoes-heavy-rain-threaten-most-130208006.html"
+    },
+    {
+      "id": "euronews-2026-12-14-antarctic-ice-shelf-tipping-points",
+      "published": "2026-12-14T07:02:00+01:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "Study: Antarctica's two largest ice shelves could hit tipping points with more warming",
+      "summary": "Research led by the British Antarctic Survey suggests the Ross and Filchner-Ronne ice shelves, which hold back land ice like a cork, could tip at about 4°C and 5.5°C of global warming. Crossing those points could add tens of centimeters of sea level rise over later centuries, but scientists say the shelves can stay stable if emissions fall fast enough.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/14/antarcticas-ice-shelves-could-trigger-irreversible-sea-level-rise-can-we-stop-their-demise"
+    },
+    {
       "id": "accuweather-2026-12-13-midwest-winter-arrives",
       "published": "2026-12-13T12:13:00-05:00",
       "tag": "Snow",
