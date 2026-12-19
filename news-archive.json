@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "fox5sandiego-2026-12-15-california-ocean-heat",
+      "published": "2026-12-15T14:24:00-08:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "NASA: Ocean off California hits record warmth for this time of year",
+      "summary": "NASA data show sea temperatures along California's coast at record highs, with many spots more than 9°F above average on Dec. 9. Scientists blame a strong El Niño, a marine heat wave and long-term warming, which are pushing tropical species north and raising algal bloom risks.",
+      "source": "FOX 5 San Diego",
+      "url": "https://www.yahoo.com/news/science/articles/record-hot-waters-off-california-222406586.html"
+    },
+    {
+      "id": "abcnews-2026-12-15-east-coast-storms-new-england-snow",
+      "published": "2026-12-15T16:22:00+00:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Cold front brings East Coast storms Tuesday, then snow for northern New England",
+      "summary": "A cold front crossing the East Tuesday night could bring thunderstorms to the I-95 corridor, with a low severe risk from Raleigh to Philadelphia, while South Florida may get 3 to 5 inches of rain. Temperatures drop Wednesday, when upstate New York and northern New England could see 1 to 3 inches of snow, and up to 6 inches in higher spots.",
+      "source": "ABC News",
+      "url": "https://www.yahoo.com/news/weather-news/articles/major-storm-brings-thunderstorms-snow-162244584.html"
+    },
+    {
+      "id": "foxweather-2026-12-15-indianapolis-first-snow-crash",
+      "published": "2026-12-15T09:43:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "First snow of the season turns deadly on Indianapolis roads",
+      "summary": "Indiana State Police said at least two people died in a 13-vehicle pileup early Tuesday on a ramp from I-69 to I-465 on Indianapolis's south side, one of dozens of crashes. Police said drivers were going too fast for conditions. The city's airport got nearly an inch of snow, while parts of southern Missouri and northwest Arkansas topped 7 inches.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/first-snow-deadly-indianapolis-area-crash-december-2026"
+    },
+    {
       "id": "floridatoday-2026-12-14-florida-tornado-flood-alerts",
       "published": "2026-12-14T08:02:00-05:00",
       "tag": "Storm",

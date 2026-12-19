@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-18T10:39:35-06:00",
+  "updated": "2026-12-19T10:40:09-06:00",
   "articles": [
+    {
+      "id": "alaskasnewssource-2026-12-18-alaska-cold-snap",
+      "published": "2026-12-18T18:19:00-09:00",
+      "tag": "Cold",
+      "icon": "🥶",
+      "title": "Alaska's coldest air in months arrives, with snow on the way",
+      "summary": "Interior Alaska could see lows of 20 to 30 below this weekend, its coldest since March, and Anchorage's highs may stay in the single digits Sunday. Wind chills near 50 below are possible in the far north and west before a new storm brings snow early next week.",
+      "source": "Alaska's News Source",
+      "url": "https://www.alaskasnewssource.com/2026/12/19/bitter-cold-weather-settles-into-state-over-weekend-with-snow-returning-next-week/"
+    },
+    {
+      "id": "accuweather-2026-12-18-christmas-week-storm",
+      "published": "2026-12-18T10:22:00-08:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Christmas-week storm to bring snow, soaking rain and a tornado risk",
+      "summary": "After moving inland from the West Coast on Sunday, the storm is set to spread snow from Denver and Salt Lake City to the Upper Midwest. Nighttime tornadoes are possible in parts of the South Tuesday into Wednesday, while heavy rain and near-record warmth reach the East Coast by Christmas Eve.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/travel/major-christmas-week-storm-threatens-travel-with-snow-downpours-and-severe-weather/1976326"
+    },
     {
       "id": "weathercom-2026-12-18-winter-storm-arabella",
       "published": "2026-12-18T07:00:00-05:00",
@@ -20,6 +40,16 @@
       "summary": "Severe turbulence led several flights leaving Washington Dulles to return Tuesday evening; all landed safely with no injuries reported. Pilots filed over 2,700 turbulence reports along the Atlantic Coast from Monday to Wednesday. Forecasters expect a stronger jet stream from Christmas Eve through Dec. 26, from Texas to Boston.",
       "source": "FOX Weather",
       "url": "https://www.foxweather.com/weather-news/east-coast-turbulence-flight-disruptions-rough-air-christmas"
+    },
+    {
+      "id": "time-2026-12-17-climate-year-review",
+      "published": "2026-12-17T17:43:28+00:00",
+      "tag": "Climate",
+      "icon": "🌡️",
+      "title": "Looking back at 2026: a year that pushed past 1.5°C of warming",
+      "summary": "TIME reports that 2026 was only the second year on record to average 1.5°C above preindustrial levels, and November briefly topped 2°C as El Niño took hold. Europe's summer heat wave was estimated to cause more than 10,000 excess deaths, while global emissions still rose slightly.",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/"
     },
     {
       "id": "foxweather-2026-12-17-midwest-snow-minnesota-crashes",
@@ -60,36 +90,6 @@
       "summary": "Forecasters see a busy stretch of weather before Christmas, starting in the Pacific Northwest this weekend. A strong storm could bring heavy snow to the Plains, Midwest and Great Lakes next week, while the East looks mild with widespread rain around Christmas Eve and Christmas Day.",
       "source": "FOX Weather",
       "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
-    },
-    {
-      "id": "fox5sandiego-2026-12-15-california-ocean-heat",
-      "published": "2026-12-15T14:24:00-08:00",
-      "tag": "Science",
-      "icon": "🔬",
-      "title": "NASA: Ocean off California hits record warmth for this time of year",
-      "summary": "NASA data show sea temperatures along California's coast at record highs, with many spots more than 9°F above average on Dec. 9. Scientists blame a strong El Niño, a marine heat wave and long-term warming, which are pushing tropical species north and raising algal bloom risks.",
-      "source": "FOX 5 San Diego",
-      "url": "https://www.yahoo.com/news/science/articles/record-hot-waters-off-california-222406586.html"
-    },
-    {
-      "id": "abcnews-2026-12-15-east-coast-storms-new-england-snow",
-      "published": "2026-12-15T16:22:00+00:00",
-      "tag": "Storm",
-      "icon": "⛈️",
-      "title": "Cold front brings East Coast storms Tuesday, then snow for northern New England",
-      "summary": "A cold front crossing the East Tuesday night could bring thunderstorms to the I-95 corridor, with a low severe risk from Raleigh to Philadelphia, while South Florida may get 3 to 5 inches of rain. Temperatures drop Wednesday, when upstate New York and northern New England could see 1 to 3 inches of snow, and up to 6 inches in higher spots.",
-      "source": "ABC News",
-      "url": "https://www.yahoo.com/news/weather-news/articles/major-storm-brings-thunderstorms-snow-162244584.html"
-    },
-    {
-      "id": "foxweather-2026-12-15-indianapolis-first-snow-crash",
-      "published": "2026-12-15T09:43:00-05:00",
-      "tag": "Snow",
-      "icon": "🌨️",
-      "title": "First snow of the season turns deadly on Indianapolis roads",
-      "summary": "Indiana State Police said at least two people died in a 13-vehicle pileup early Tuesday on a ramp from I-69 to I-465 on Indianapolis's south side, one of dozens of crashes. Police said drivers were going too fast for conditions. The city's airport got nearly an inch of snow, while parts of southern Missouri and northwest Arkansas topped 7 inches.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/first-snow-deadly-indianapolis-area-crash-december-2026"
     }
   ]
 }
