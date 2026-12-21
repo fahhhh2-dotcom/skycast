@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-19T10:40:09-06:00",
+  "updated": "2026-12-21T10:39:32-06:00",
   "articles": [
+    {
+      "id": "twc-2026-12-21-south-severe-storms",
+      "published": "2026-12-21T06:41:00-05:00",
+      "tag": "Tornado",
+      "icon": "🌪️",
+      "title": "Severe storms, possibly strong tornadoes, to hit the South Tuesday and Wednesday",
+      "summary": "Millions across the South face severe thunderstorms during Christmas week. On Tuesday, Dallas, Houston, Austin, Oklahoma City, Little Rock and New Orleans could see large hail, damaging winds and tornadoes, some possibly EF2 or stronger. On Wednesday the risk moves to the Southeast, including Atlanta, Birmingham and Tallahassee.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/21/storms/severe/video/christmas-week-severe-storms-south-tornado-hail-wind"
+    },
+    {
+      "id": "foxweather-2026-12-20-midwest-snow-blizzard",
+      "published": "2026-12-20T21:30:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Snow and possible blizzard conditions to slow Plains and Midwest travel midweek",
+      "summary": "Rain or a wintry mix should turn to accumulating snow late Tuesday into Wednesday from northern Kansas and eastern Nebraska to Iowa, Minnesota and Wisconsin. Gusts of 35 to 45 mph could bring whiteouts and possible blizzard conditions, with wind chills near or below zero by Wednesday morning. Exactly where the heaviest snow falls is still uncertain.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding"
+    },
+    {
+      "id": "abc-2026-12-20-west-coast-surf-king-tides",
+      "published": "2026-12-20T14:02:00-05:00",
+      "tag": "Storm",
+      "icon": "🌊",
+      "title": "Storm piles snow on Northwest mountains and sends huge waves to the West Coast",
+      "summary": "Several feet of snow had fallen in parts of western Washington and northwestern Oregon by Sunday morning as the storm came ashore. Waves up to 25 feet were possible on parts of the Oregon coast, and King Tides peaking Dec. 23-25 put San Francisco under a coastal flood advisory. The storm then heads east across the country.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/US/cross-country-storm-expected-affect-holiday-travel-millions/story?id=139071949"
+    },
     {
       "id": "alaskasnewssource-2026-12-18-alaska-cold-snap",
       "published": "2026-12-18T18:19:00-09:00",
@@ -60,36 +90,6 @@
       "summary": "A fast-moving storm is spreading snow from the Midwest toward New England, with 1 to 3 inches possible in parts of northern Illinois, southern Wisconsin and Michigan. Minnesota State Patrol reported more than 300 crashes on Wednesday that killed three people. Erie, Pa., and Burlington, Vt., set records for their latest first snow.",
       "source": "FOX Weather",
       "url": "https://www.foxweather.com/weather-news/snow-midwest-new-england-warm-super-el-nino-winter-2026"
-    },
-    {
-      "id": "kitsapsun-2026-12-16-puget-sound-first-snow",
-      "published": "2026-12-16T15:10:00-08:00",
-      "tag": "Snow",
-      "icon": "❄️",
-      "title": "Puget Sound could see its first snow of the year this weekend",
-      "summary": "The National Weather Service expects heavy mountain snow in the Cascades and Olympics from Thursday through Sunday, peaking at Snoqualmie, Stevens and White passes Saturday morning. Many lowland areas may get a rain and snow mix, with Sunday and Monday the likeliest days for snow around Seattle.",
-      "source": "Kitsap Sun",
-      "url": "https://yahoo.com/news/weather-news/articles/puget-sound-region-could-see-231051404.html"
-    },
-    {
-      "id": "foxweather-2026-12-16-northeast-first-snow",
-      "published": "2026-12-16T07:37:00-05:00",
-      "tag": "Snow",
-      "icon": "🌨️",
-      "title": "Wednesday snow could end record-long snowless streaks in the Northeast",
-      "summary": "A coastal low is set to turn rain to wet snow across parts of New York and New England on Wednesday. The highest peaks could top a foot, while some lower towns may get 3 to 4 inches. Burlington, Vermont, is expected to finally end its historic wait for measurable snow.",
-      "source": "FOX Weather",
-      "url": "https://www.aol.com/articles/first-flakes-could-fly-parts-104323000.html"
-    },
-    {
-      "id": "foxweather-2026-12-15-christmas-week-storm",
-      "published": "2026-12-15T20:56:00-05:00",
-      "tag": "Storm",
-      "icon": "⛈️",
-      "title": "Stormy pattern could disrupt Christmas week travel for millions",
-      "summary": "Forecasters see a busy stretch of weather before Christmas, starting in the Pacific Northwest this weekend. A strong storm could bring heavy snow to the Plains, Midwest and Great Lakes next week, while the East looks mild with widespread rain around Christmas Eve and Christmas Day.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
     }
   ]
 }

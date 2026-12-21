@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "kitsapsun-2026-12-16-puget-sound-first-snow",
+      "published": "2026-12-16T15:10:00-08:00",
+      "tag": "Snow",
+      "icon": "❄️",
+      "title": "Puget Sound could see its first snow of the year this weekend",
+      "summary": "The National Weather Service expects heavy mountain snow in the Cascades and Olympics from Thursday through Sunday, peaking at Snoqualmie, Stevens and White passes Saturday morning. Many lowland areas may get a rain and snow mix, with Sunday and Monday the likeliest days for snow around Seattle.",
+      "source": "Kitsap Sun",
+      "url": "https://yahoo.com/news/weather-news/articles/puget-sound-region-could-see-231051404.html"
+    },
+    {
+      "id": "foxweather-2026-12-16-northeast-first-snow",
+      "published": "2026-12-16T07:37:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Wednesday snow could end record-long snowless streaks in the Northeast",
+      "summary": "A coastal low is set to turn rain to wet snow across parts of New York and New England on Wednesday. The highest peaks could top a foot, while some lower towns may get 3 to 4 inches. Burlington, Vermont, is expected to finally end its historic wait for measurable snow.",
+      "source": "FOX Weather",
+      "url": "https://www.aol.com/articles/first-flakes-could-fly-parts-104323000.html"
+    },
+    {
+      "id": "foxweather-2026-12-15-christmas-week-storm",
+      "published": "2026-12-15T20:56:00-05:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Stormy pattern could disrupt Christmas week travel for millions",
+      "summary": "Forecasters see a busy stretch of weather before Christmas, starting in the Pacific Northwest this weekend. A strong storm could bring heavy snow to the Plains, Midwest and Great Lakes next week, while the East looks mild with widespread rain around Christmas Eve and Christmas Day.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
+    },
+    {
       "id": "fox5sandiego-2026-12-15-california-ocean-heat",
       "published": "2026-12-15T14:24:00-08:00",
       "tag": "Science",
