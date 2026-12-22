@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "foxweather-2026-12-17-east-coast-turbulence",
+      "published": "2026-12-17T17:40:00-05:00",
+      "tag": "Wind",
+      "icon": "✈️",
+      "title": "Rough air sent flights back to Dulles, and more turbulence may come for Christmas",
+      "summary": "Severe turbulence led several flights leaving Washington Dulles to return Tuesday evening; all landed safely with no injuries reported. Pilots filed over 2,700 turbulence reports along the Atlantic Coast from Monday to Wednesday. Forecasters expect a stronger jet stream from Christmas Eve through Dec. 26, from Texas to Boston.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/east-coast-turbulence-flight-disruptions-rough-air-christmas"
+    },
+    {
+      "id": "time-2026-12-17-climate-year-review",
+      "published": "2026-12-17T17:43:28+00:00",
+      "tag": "Climate",
+      "icon": "🌡️",
+      "title": "Looking back at 2026: a year that pushed past 1.5°C of warming",
+      "summary": "TIME reports that 2026 was only the second year on record to average 1.5°C above preindustrial levels, and November briefly topped 2°C as El Niño took hold. Europe's summer heat wave was estimated to cause more than 10,000 excess deaths, while global emissions still rose slightly.",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/"
+    },
+    {
+      "id": "foxweather-2026-12-17-midwest-snow-minnesota-crashes",
+      "published": "2026-12-17T08:30:40-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Midwest snow turns deadly in Minnesota as more cities end snowless streaks",
+      "summary": "A fast-moving storm is spreading snow from the Midwest toward New England, with 1 to 3 inches possible in parts of northern Illinois, southern Wisconsin and Michigan. Minnesota State Patrol reported more than 300 crashes on Wednesday that killed three people. Erie, Pa., and Burlington, Vt., set records for their latest first snow.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/snow-midwest-new-england-warm-super-el-nino-winter-2026"
+    },
+    {
       "id": "kitsapsun-2026-12-16-puget-sound-first-snow",
       "published": "2026-12-16T15:10:00-08:00",
       "tag": "Snow",

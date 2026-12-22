@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-21T10:39:32-06:00",
+  "updated": "2026-12-22T10:39:51-06:00",
   "articles": [
+    {
+      "id": "wmo-2026-12-22-el-nino-peak",
+      "published": "2026-12-22T08:04:54+01:00",
+      "tag": "Climate",
+      "icon": "🌊",
+      "title": "WMO: Exceptional El Niño should peak around January, with effects lasting into 2027",
+      "summary": "The World Meteorological Organization expects this El Niño to peak around January 2027 and then slowly weaken. November ocean temperatures in a key Pacific zone ran 3.2°C above average, and November was the hottest on record globally. Ecuador, Peru and Paraguay have declared emergencies.",
+      "source": "World Meteorological Organization",
+      "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+    },
+    {
+      "id": "foxweather-2026-12-21-christmas-eve-cooldown",
+      "published": "2026-12-21T12:57:00-05:00",
+      "tag": "Cold",
+      "icon": "🥶",
+      "title": "Cold air follows the Christmas storm, chilling nearly 160 million people",
+      "summary": "Behind the storm, colder-than-normal air will reach nearly 160 million Americans by Christmas Eve, lingering in the Rockies, Southwest and Plains through Christmas Day. The East runs 15 to 20 degrees warmer than average first, with possible record highs and 2 to 3 inches of rain in some areas.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/christmas-eve-cooldown-below-average-temperatures-millions"
+    },
+    {
+      "id": "abc-2026-12-21-northwest-storm-outages",
+      "published": "2026-12-21T07:36:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Northwest storm cuts power to over 500,000 customers and snarls Sea-Tac flights",
+      "summary": "Heavy snow, strong winds and soggy ground knocked out power to more than 500,000 customers in Washington, Oregon and northwestern California. Seattle-Tacoma airport briefly halted flights and hundreds were canceled, while the Cascades got several feet of snow. The storm now heads east.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/US/winter-storm-brings-travel-chaos-pacific-northwest-set/story?id=139086740"
+    },
     {
       "id": "twc-2026-12-21-south-severe-storms",
       "published": "2026-12-21T06:41:00-05:00",
@@ -60,36 +90,6 @@
       "summary": "An atmospheric river will soak Washington and Oregon this weekend, with a stronger storm following Sunday into Monday and spreading to California and the Rockies. The Cascades, including Snoqualmie and Stevens passes, could get 1 to 3 feet of snow. Localized flooding, power outages and tree damage are possible.",
       "source": "The Weather Channel",
       "url": "https://weather.com/2026/12/18/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella"
-    },
-    {
-      "id": "foxweather-2026-12-17-east-coast-turbulence",
-      "published": "2026-12-17T17:40:00-05:00",
-      "tag": "Wind",
-      "icon": "✈️",
-      "title": "Rough air sent flights back to Dulles, and more turbulence may come for Christmas",
-      "summary": "Severe turbulence led several flights leaving Washington Dulles to return Tuesday evening; all landed safely with no injuries reported. Pilots filed over 2,700 turbulence reports along the Atlantic Coast from Monday to Wednesday. Forecasters expect a stronger jet stream from Christmas Eve through Dec. 26, from Texas to Boston.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/east-coast-turbulence-flight-disruptions-rough-air-christmas"
-    },
-    {
-      "id": "time-2026-12-17-climate-year-review",
-      "published": "2026-12-17T17:43:28+00:00",
-      "tag": "Climate",
-      "icon": "🌡️",
-      "title": "Looking back at 2026: a year that pushed past 1.5°C of warming",
-      "summary": "TIME reports that 2026 was only the second year on record to average 1.5°C above preindustrial levels, and November briefly topped 2°C as El Niño took hold. Europe's summer heat wave was estimated to cause more than 10,000 excess deaths, while global emissions still rose slightly.",
-      "source": "TIME",
-      "url": "https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/"
-    },
-    {
-      "id": "foxweather-2026-12-17-midwest-snow-minnesota-crashes",
-      "published": "2026-12-17T08:30:40-05:00",
-      "tag": "Snow",
-      "icon": "🌨️",
-      "title": "Midwest snow turns deadly in Minnesota as more cities end snowless streaks",
-      "summary": "A fast-moving storm is spreading snow from the Midwest toward New England, with 1 to 3 inches possible in parts of northern Illinois, southern Wisconsin and Michigan. Minnesota State Patrol reported more than 300 crashes on Wednesday that killed three people. Erie, Pa., and Burlington, Vt., set records for their latest first snow.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/snow-midwest-new-england-warm-super-el-nino-winter-2026"
     }
   ]
 }
