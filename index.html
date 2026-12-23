@@ -692,6 +692,10 @@
   @keyframes bsDrop { 0% { transform: translateY(-6px); opacity:0; } 20% { opacity:1; } 100% { transform: translateY(22px); opacity:0; } }
   @media (prefers-reduced-motion: reduce) { .bs-cloud, .bs-sun, .bs-rays { animation:none; } .bs-rain path { animation:none; opacity:1; } }
   /* ===== SkyCast Plus ===== */
+  .adslot { padding:10px 12px 12px; min-height:120px; overflow:hidden; }
+  .adslot[hidden] { display:none !important; }
+  .adslot .ad-label { display:block; font-size:.68rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--soft); margin:0 2px 6px; }
+  .newswrap .adslot { margin:14px 0; }
   .plus-list { list-style:none; text-align:left; display:grid; gap:10px; margin:6px 0 10px; }
   .plus-list li { display:flex; gap:12px; align-items:flex-start; font-size:.9rem; line-height:1.4; color:var(--soft); }
   .plus-list li span { flex:0 0 auto; font-size:1.3rem; line-height:1.1; }
@@ -1372,6 +1376,7 @@
       <div class="ph"><h3>Next 24 hours</h3><span>Temperature & chance of rain</span></div>
       <div class="hscroll" id="hourly"></div>
     </section>
+    <aside class="panel adslot" data-ad="weather1" hidden><span class="ad-label">Advertisement</span></aside>
     <section class="panel o-plus" id="plusHours" style="display:none">
       <div class="ph"><h3>Hour by hour · 7 days <span class="plus-pill">PLUS</span></h3><span>Tap a day</span></div>
       <div class="ph-days" id="phDays"></div>
@@ -1412,6 +1417,7 @@
       <div style="display:flex;align-items:center;gap:14px"><div class="rt-ic">🗺️</div><div><b>Radar</b><span>Live and future radar, satellite, rain totals, storm outlook, hurricanes and warnings</span></div></div>
       <div class="go">Open ›</div>
     </a>
+    <aside class="panel adslot" data-ad="weather2" hidden><span class="ad-label">Advertisement</span></aside>
     <a class="panel news-teaser" href="#news" id="newsTeaser" style="display:none"></a>
     <section class="panel" id="afdPanel" style="display:none">
       <div class="ph"><h3>What forecasters are saying</h3><span id="afdOffice"></span></div>
@@ -1460,6 +1466,7 @@
     <div id="newsChips" class="nchips nws-raw"></div>
     <div id="newsLocal" class="nws-raw"></div>
     <div id="newsList"><div class="msg"><div class="spinner"></div>Loading news…</div></div>
+    <aside class="panel adslot" data-ad="news" hidden><span class="ad-label">Advertisement</span></aside>
     <div id="newsArch" class="nws-raw"></div>
   </main>
 </div>
@@ -3404,7 +3411,7 @@ addEventListener("online", () => load(true));
 
 
 /* ---------- Auto-update: reload when a newer version of SkyCast is published ---------- */
-const BUILD = "20261120203100";   // kept equal to version.json on every publish
+const BUILD = "20261223124309";   // kept equal to version.json on every publish
 async function checkForUpdate(opts) {
   try {
     const r = await fetch("version.json?t=" + Date.now(), { cache: "no-store" });
@@ -3524,6 +3531,7 @@ function showView() {
   $("tabR").classList.toggle("on", radar);
   $("tabN").classList.toggle("on", news);
   if (news) loadNews();
+  if (typeof paintAds === "function") setTimeout(paintAds, 60);
   if (radar) {
     if (!map) initMap();
     else setTimeout(() => map.invalidateSize(), 50);
@@ -4127,6 +4135,15 @@ const ONE_TIME_CODE_HASHES = ["5bc45e9a1e3ded64f75978bd450b960d7235d6f1cae367d07
 const STRIPE_LINK = "https://buy.stripe.com/test_28E7sNcmzebh1XcacU93y00";   // Stripe sandbox (test) link, kept for later
 const PLUS_LINK = PLUS_PROVIDER === "soon" ? "" : PLUS_PROVIDER === "cashapp" ? CASHAPP_LINK : PLUS_PROVIDER === "bmc" ? BMC_LINK : STRIPE_LINK;
 const PLUS_PORTAL = "";   // optional: your Stripe customer portal link, so members can cancel or update their card
+/* ---------- Ads (Google AdSense) ----------
+   Ads stay OFF until both of these are filled in:
+   1. ADS_CLIENT: the publisher code from the (parent's) AdSense account, like "ca-pub-1234567890123456"
+   2. ADS_SLOTS: one "display ad unit" number per spot, from AdSense > Ads > By ad unit
+   Spots with no number stay hidden. SkyCast Plus members never see ads.
+   Ads are never shown on the radar map or on storm warnings. */
+var ADS_CLIENT = "";
+var ADS_SLOTS = { weather1: "", weather2: "", news: "" };
+function adsOn() { return /^ca-pub-\d{10,20}$/.test(ADS_CLIENT); }
 const PLUS_FEATURES = [
   ["📈", "Hour-by-hour for all 7 days", "Every hour of the week, not just the next 24."],
   ["📊", "Detail charts", "Feels-like, wind gusts and humidity, hour by hour."],
@@ -4142,6 +4159,7 @@ const PLUS_FEATURES = [
   ["🏅", "Supporter badge", "A Plus badge on your account."],
   ["🚀", "Early access", "Try new SkyCast features before everyone else."]
 ];
+if (adsOn()) PLUS_FEATURES.unshift(["🚫", "No ads", "SkyCast with zero ads, everywhere."]);
 function paintPlus() {
   setTimeout(() => { try { if (typeof renderPlusLocks === "function") renderPlusLocks(); } catch(e) {} }, 0);
   document.querySelectorAll("[data-plus-list]").forEach(ul => ul.innerHTML = PLUS_FEATURES.map(([i, t, d]) => `<li><span>${i}</span><div><b>${t}</b>${d}</div></li>`).join(""));
@@ -4359,8 +4377,37 @@ function renderPlusPanels() {
   if (on && data) { try { renderPlusHours(); } catch(e) { console.warn(e); } try { renderPlusCharts(); } catch(e) { console.warn(e); } }
   if (data) { try { renderBrief(); } catch(e) { console.warn(e); } }
   if (typeof renderExtras === "function") renderExtras();
+  paintAds();
 }
 $("plusTeaser").onclick = () => $("plusView").classList.add("open");
+
+var adsScript = false;
+function paintAds() {
+  const show = adsOn() && !isPlus();
+  document.querySelectorAll(".adslot").forEach(el => {
+    const slot = ADS_SLOTS[el.dataset.ad];
+    el.hidden = !(show && slot);
+    // only ask Google for an ad once the spot is actually on screen (hidden tabs have no width)
+    if (el.hidden || el.dataset.filled || !el.offsetWidth) return;
+    el.dataset.filled = "1";
+    const ins = document.createElement("ins");
+    ins.className = "adsbygoogle";
+    ins.style.display = "block";
+    ins.dataset.adClient = ADS_CLIENT;
+    ins.dataset.adSlot = slot;
+    ins.dataset.adFormat = "auto";
+    ins.dataset.fullWidthResponsive = "true";
+    el.appendChild(ins);
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch(e) {}
+  });
+  if (show && !adsScript && document.querySelector(".adslot:not([hidden])")) {
+    adsScript = true;
+    const sc = document.createElement("script");
+    sc.async = true; sc.crossOrigin = "anonymous";
+    sc.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + ADS_CLIENT;
+    document.head.appendChild(sc);
+  }
+}
 { const _render = render; render = function() { _render.apply(this, arguments); renderPlusPanels(); }; }
 
 /* ---------- Plus: animated backgrounds (rain, snow, stars) ---------- */
