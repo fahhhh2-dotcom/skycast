@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-22T10:39:51-06:00",
+  "updated": "2026-12-23T10:40:08-06:00",
   "articles": [
+    {
+      "id": "weathercom-2026-12-23-christmas-eve-day-forecast",
+      "published": "2026-12-23T08:30:00-05:00",
+      "tag": "Rain",
+      "icon": "🌧️",
+      "title": "Soggy, windy Christmas Eve in the East, then lake-effect snow and a new storm",
+      "summary": "Heavy rain and some thunderstorms will stretch from New England to Florida on Christmas Eve, with flash flooding possible along the Northeast I-95 corridor as recent snow melts. Christmas Day brings heavy lake-effect snow to Great Lakes snowbelts, and another storm may form off the East Coast late Sunday.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/23/travel/christmas-travel-forecast-storm"
+    },
+    {
+      "id": "ap-2026-12-23-midwest-blizzard-texas-tornado",
+      "published": "2026-12-23T08:04:00-05:00",
+      "tag": "Tornado",
+      "icon": "🌪️",
+      "title": "Deadly Texas tornado and Midwest blizzard slam the year's busiest travel day",
+      "summary": "A tornado Tuesday night killed at least one person and damaged more than 100 homes in Jasper County, Texas, near the Louisiana line. In the Midwest, snow and strong winds shut long stretches of two Iowa interstates, with 8 inches or more expected from northern Iowa into Minnesota and Wisconsin.",
+      "source": "Associated Press (via ABC News)",
+      "url": "https://abcnews.com/US/wireStory/blizzard-conditions-snarl-midwest-holiday-travel-texas-tornado-139145056"
+    },
     {
       "id": "wmo-2026-12-22-el-nino-peak",
       "published": "2026-12-22T08:04:54+01:00",
@@ -70,26 +90,6 @@
       "summary": "Interior Alaska could see lows of 20 to 30 below this weekend, its coldest since March, and Anchorage's highs may stay in the single digits Sunday. Wind chills near 50 below are possible in the far north and west before a new storm brings snow early next week.",
       "source": "Alaska's News Source",
       "url": "https://www.alaskasnewssource.com/2026/12/19/bitter-cold-weather-settles-into-state-over-weekend-with-snow-returning-next-week/"
-    },
-    {
-      "id": "accuweather-2026-12-18-christmas-week-storm",
-      "published": "2026-12-18T10:22:00-08:00",
-      "tag": "Storm",
-      "icon": "⛈️",
-      "title": "Christmas-week storm to bring snow, soaking rain and a tornado risk",
-      "summary": "After moving inland from the West Coast on Sunday, the storm is set to spread snow from Denver and Salt Lake City to the Upper Midwest. Nighttime tornadoes are possible in parts of the South Tuesday into Wednesday, while heavy rain and near-record warmth reach the East Coast by Christmas Eve.",
-      "source": "AccuWeather",
-      "url": "https://www.accuweather.com/en/travel/major-christmas-week-storm-threatens-travel-with-snow-downpours-and-severe-weather/1976326"
-    },
-    {
-      "id": "weathercom-2026-12-18-winter-storm-arabella",
-      "published": "2026-12-18T07:00:00-05:00",
-      "tag": "Storm",
-      "icon": "🌨️",
-      "title": "Winter Storm Arabella set to hit the Pacific Northwest with rain, snow and wind",
-      "summary": "An atmospheric river will soak Washington and Oregon this weekend, with a stronger storm following Sunday into Monday and spreading to California and the Rockies. The Cascades, including Snoqualmie and Stevens passes, could get 1 to 3 feet of snow. Localized flooding, power outages and tree damage are possible.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/18/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella"
     }
   ]
 }

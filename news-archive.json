@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "accuweather-2026-12-18-christmas-week-storm",
+      "published": "2026-12-18T10:22:00-08:00",
+      "tag": "Storm",
+      "icon": "⛈️",
+      "title": "Christmas-week storm to bring snow, soaking rain and a tornado risk",
+      "summary": "After moving inland from the West Coast on Sunday, the storm is set to spread snow from Denver and Salt Lake City to the Upper Midwest. Nighttime tornadoes are possible in parts of the South Tuesday into Wednesday, while heavy rain and near-record warmth reach the East Coast by Christmas Eve.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/travel/major-christmas-week-storm-threatens-travel-with-snow-downpours-and-severe-weather/1976326"
+    },
+    {
+      "id": "weathercom-2026-12-18-winter-storm-arabella",
+      "published": "2026-12-18T07:00:00-05:00",
+      "tag": "Storm",
+      "icon": "🌨️",
+      "title": "Winter Storm Arabella set to hit the Pacific Northwest with rain, snow and wind",
+      "summary": "An atmospheric river will soak Washington and Oregon this weekend, with a stronger storm following Sunday into Monday and spreading to California and the Rockies. The Cascades, including Snoqualmie and Stevens passes, could get 1 to 3 feet of snow. Localized flooding, power outages and tree damage are possible.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/18/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella"
+    },
+    {
       "id": "foxweather-2026-12-17-east-coast-turbulence",
       "published": "2026-12-17T17:40:00-05:00",
       "tag": "Wind",
@@ -909,16 +929,6 @@
       "summary": "Greater Boston saw mainly a cold rain from Friday's nor'easter, with north-northeast winds gusting to around 30 mph. Some higher spots in New England picked up a few inches of snow before the storm pulled away.",
       "source": "NBC Boston",
       "url": "https://www.nbcboston.com/news/local/weather-boston-noreaster-rain-snow-radar/4048824/"
-    },
-    {
-      "id": "weathercom-2026-11-12-super-el-nino",
-      "published": "2026-11-12T15:30:00-05:00",
-      "tag": "Climate",
-      "icon": "🔬",
-      "title": "This El Niño may soon become the strongest on record",
-      "summary": "Pacific waters in NOAA's key monitoring zone were 2.5°C above average in mid-November, and NOAA puts the odds of a historic event at about 60%. Its effects have already shown up, including the fewest Atlantic hurricanes since 1925. A warm North, wet South pattern is expected through at least February.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/11/12/forecast/national/super-el-nino-nearing-a-record-us-weather-pattern"
     }
   ]
 }
