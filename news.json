@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-23T10:40:08-06:00",
+  "updated": "2026-12-24T10:40:05-06:00",
   "articles": [
+    {
+      "id": "abc-2026-12-24-christmas-eve-storm-flooding",
+      "published": "2026-12-24T11:29:00-05:00",
+      "tag": "Flood",
+      "icon": "🌧️",
+      "title": "Christmas Eve storm drenches the East as NYC airports pause flights",
+      "summary": "More than 50 million people from Delaware to Maine are under a flood watch, and parts of New England could see 5 to 8 inches of rain. Gusts hit 60 mph at LaGuardia, and New York-area airports had ground stops Thursday morning. Iowa got blizzard conditions, with about 10 inches in Des Moines.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+    },
+    {
+      "id": "accuweather-2026-12-23-lake-effect-buffalo-white-christmas",
+      "published": "2026-12-23T09:54:00-08:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Lake-effect snow to bury Buffalo as a cold blast brings a surprise white Christmas",
+      "summary": "Cold winds behind the storm could dump 1 to 3 feet of lake-effect snow, with 12 to 18 inches expected in downtown Buffalo. Mountains from the Carolinas to New England may get a few inches by Christmas morning. Big cities like New York and Boston aren't expected to see any snow stick.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/winter-weather/cold-christmas-winds-to-bring-snow-as-lake-effect-snow-buries-buffalo/1979336"
+    },
     {
       "id": "weathercom-2026-12-23-christmas-eve-day-forecast",
       "published": "2026-12-23T08:30:00-05:00",
@@ -20,6 +40,16 @@
       "summary": "A tornado Tuesday night killed at least one person and damaged more than 100 homes in Jasper County, Texas, near the Louisiana line. In the Midwest, snow and strong winds shut long stretches of two Iowa interstates, with 8 inches or more expected from northern Iowa into Minnesota and Wisconsin.",
       "source": "Associated Press (via ABC News)",
       "url": "https://abcnews.com/US/wireStory/blizzard-conditions-snarl-midwest-holiday-travel-texas-tornado-139145056"
+    },
+    {
+      "id": "illinois-2026-12-22-tornadoes-midcentury-study",
+      "published": "2026-12-22T08:43:00-06:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "Study: U.S. tornadoes could be about 30% more common by midcentury",
+      "summary": "University of Illinois researchers project tornado activity rising about 30% on average in 2040–2059 under a high-emissions scenario, and up to 50% in some areas. The Southeast would see the biggest jump, especially in spring. The authors note the scenario may be too extreme.",
+      "source": "University of Illinois News Bureau",
+      "url": "https://news.illinois.edu/study-forecasts-increased-tornado-activity-by-mid-century/"
     },
     {
       "id": "wmo-2026-12-22-el-nino-peak",
@@ -60,36 +90,6 @@
       "summary": "Millions across the South face severe thunderstorms during Christmas week. On Tuesday, Dallas, Houston, Austin, Oklahoma City, Little Rock and New Orleans could see large hail, damaging winds and tornadoes, some possibly EF2 or stronger. On Wednesday the risk moves to the Southeast, including Atlanta, Birmingham and Tallahassee.",
       "source": "The Weather Channel",
       "url": "https://weather.com/2026/12/21/storms/severe/video/christmas-week-severe-storms-south-tornado-hail-wind"
-    },
-    {
-      "id": "foxweather-2026-12-20-midwest-snow-blizzard",
-      "published": "2026-12-20T21:30:00-05:00",
-      "tag": "Snow",
-      "icon": "🌨️",
-      "title": "Snow and possible blizzard conditions to slow Plains and Midwest travel midweek",
-      "summary": "Rain or a wintry mix should turn to accumulating snow late Tuesday into Wednesday from northern Kansas and eastern Nebraska to Iowa, Minnesota and Wisconsin. Gusts of 35 to 45 mph could bring whiteouts and possible blizzard conditions, with wind chills near or below zero by Wednesday morning. Exactly where the heaviest snow falls is still uncertain.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding"
-    },
-    {
-      "id": "abc-2026-12-20-west-coast-surf-king-tides",
-      "published": "2026-12-20T14:02:00-05:00",
-      "tag": "Storm",
-      "icon": "🌊",
-      "title": "Storm piles snow on Northwest mountains and sends huge waves to the West Coast",
-      "summary": "Several feet of snow had fallen in parts of western Washington and northwestern Oregon by Sunday morning as the storm came ashore. Waves up to 25 feet were possible on parts of the Oregon coast, and King Tides peaking Dec. 23-25 put San Francisco under a coastal flood advisory. The storm then heads east across the country.",
-      "source": "ABC News",
-      "url": "https://abcnews.com/US/cross-country-storm-expected-affect-holiday-travel-millions/story?id=139071949"
-    },
-    {
-      "id": "alaskasnewssource-2026-12-18-alaska-cold-snap",
-      "published": "2026-12-18T18:19:00-09:00",
-      "tag": "Cold",
-      "icon": "🥶",
-      "title": "Alaska's coldest air in months arrives, with snow on the way",
-      "summary": "Interior Alaska could see lows of 20 to 30 below this weekend, its coldest since March, and Anchorage's highs may stay in the single digits Sunday. Wind chills near 50 below are possible in the far north and west before a new storm brings snow early next week.",
-      "source": "Alaska's News Source",
-      "url": "https://www.alaskasnewssource.com/2026/12/19/bitter-cold-weather-settles-into-state-over-weekend-with-snow-returning-next-week/"
     }
   ]
 }

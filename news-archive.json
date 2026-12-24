@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "foxweather-2026-12-20-midwest-snow-blizzard",
+      "published": "2026-12-20T21:30:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Snow and possible blizzard conditions to slow Plains and Midwest travel midweek",
+      "summary": "Rain or a wintry mix should turn to accumulating snow late Tuesday into Wednesday from northern Kansas and eastern Nebraska to Iowa, Minnesota and Wisconsin. Gusts of 35 to 45 mph could bring whiteouts and possible blizzard conditions, with wind chills near or below zero by Wednesday morning. Exactly where the heaviest snow falls is still uncertain.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding"
+    },
+    {
+      "id": "abc-2026-12-20-west-coast-surf-king-tides",
+      "published": "2026-12-20T14:02:00-05:00",
+      "tag": "Storm",
+      "icon": "🌊",
+      "title": "Storm piles snow on Northwest mountains and sends huge waves to the West Coast",
+      "summary": "Several feet of snow had fallen in parts of western Washington and northwestern Oregon by Sunday morning as the storm came ashore. Waves up to 25 feet were possible on parts of the Oregon coast, and King Tides peaking Dec. 23-25 put San Francisco under a coastal flood advisory. The storm then heads east across the country.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/US/cross-country-storm-expected-affect-holiday-travel-millions/story?id=139071949"
+    },
+    {
+      "id": "alaskasnewssource-2026-12-18-alaska-cold-snap",
+      "published": "2026-12-18T18:19:00-09:00",
+      "tag": "Cold",
+      "icon": "🥶",
+      "title": "Alaska's coldest air in months arrives, with snow on the way",
+      "summary": "Interior Alaska could see lows of 20 to 30 below this weekend, its coldest since March, and Anchorage's highs may stay in the single digits Sunday. Wind chills near 50 below are possible in the far north and west before a new storm brings snow early next week.",
+      "source": "Alaska's News Source",
+      "url": "https://www.alaskasnewssource.com/2026/12/19/bitter-cold-weather-settles-into-state-over-weekend-with-snow-returning-next-week/"
+    },
+    {
       "id": "accuweather-2026-12-18-christmas-week-storm",
       "published": "2026-12-18T10:22:00-08:00",
       "tag": "Storm",
@@ -893,42 +923,6 @@
       "summary": "The storm that brought rain and mountain snow to California is crossing Texas and Oklahoma into early next week. Dallas has had just 0.19 inch of rain since Oct. 5, so the downpours should mostly help. Houston, Austin and San Antonio also get storms, and flash flooding is possible in central and coastal Texas.",
       "source": "AccuWeather",
       "url": "https://www.accuweather.com/en/weather-forecasts/downpours-to-drench-texas-including-dallas-and-houston-this-weekend/1958501"
-    },
-    {
-      "id": "foxweather-2026-11-13-noreaster",
-      "published": "2026-11-13T06:30:00-05:00",
-      "tag": "Storm",
-      "icon": "🌨️",
-      "title": "Nor'easter soaks the I-95 corridor as the season's first snow falls up north",
-      "summary": "A nor'easter brought heavy rain and wind to the East Coast on Friday. The heaviest snow was expected Friday afternoon into Saturday morning in upstate New York, southern Vermont and New Hampshire, with 1 to 3 inches possible in the Adirondacks and the Green and White Mountains. Lake-effect rain and snow were set to follow around the Great Lakes.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/northeast-faces-messy-friday-as-noreaster-ushers-in-rain-wind-and-snow"
-    },
-    {
-      "id": "abcnews-2026-11-13-west-storms",
-      "published": "2026-11-13T06:28:00-05:00",
-      "tag": "Storm",
-      "states": [
-        "CA"
-      ],
-      "icon": "🌊",
-      "title": "Storm train hits the West with Sierra snow, strong winds and huge surf",
-      "summary": "A string of storms is moving across the West, with up to 2 feet of snow possible on the highest Sierra Nevada peaks near Lake Tahoe and Mammoth Lakes. A high surf warning from Monterey to Crescent City calls for waves as high as 35 feet on Saturday, and another storm could arrive Wednesday.",
-      "source": "ABC News",
-      "url": "https://abcnews.com/US/storms-bring-heavy-snow-powerful-winds-dangerous-surf/story?id=138104059"
-    },
-    {
-      "id": "nbcboston-2026-11-13-noreaster",
-      "published": "2026-11-13T05:48:00-05:00",
-      "tag": "Local",
-      "states": [
-        "MA"
-      ],
-      "icon": "🌧️",
-      "title": "Boston gets mostly cold rain as the nor'easter moves out",
-      "summary": "Greater Boston saw mainly a cold rain from Friday's nor'easter, with north-northeast winds gusting to around 30 mph. Some higher spots in New England picked up a few inches of snow before the storm pulled away.",
-      "source": "NBC Boston",
-      "url": "https://www.nbcboston.com/news/local/weather-boston-noreaster-rain-snow-radar/4048824/"
     }
   ]
 }
