@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-24T10:40:05-06:00",
+  "updated": "2026-12-25T10:39:47-06:00",
   "articles": [
+    {
+      "id": "cbs-2026-12-25-christmas-storm-aftermath",
+      "published": "2026-12-25T07:54:00-05:00",
+      "tag": "Storm",
+      "icon": "🌊",
+      "title": "Christmas storm leaves floods, outages and a record soaking in New York",
+      "summary": "The storm that drenched the East left nearly 240,000 utility customers without power Friday morning, mostly in the Northeast. Central Park logged 3.03 inches on Christmas Eve, New York City's wettest on record, and more than 780 U.S. flights were canceled Thursday. Lake-effect snow could bury Buffalo under more than a foot by Saturday.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
+    },
+    {
+      "id": "weathercom-2026-12-24-california-new-year-storms",
+      "published": "2026-12-24T16:15:00-05:00",
+      "tag": "Rain",
+      "icon": "🌧️",
+      "title": "Pacific storms to soak California and pile feet of snow on the Sierra into New Year",
+      "summary": "A series of Pacific storms is expected to reach California after Christmas, coming more often as the new year nears. The Sierra could get multiple feet of snow, and lower parts of Northern California may see 6 or more inches of rain over a week. Flooding is possible later on, and the wet pattern may last into early January.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/24/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow"
+    },
     {
       "id": "abc-2026-12-24-christmas-eve-storm-flooding",
       "published": "2026-12-24T11:29:00-05:00",
@@ -10,6 +30,16 @@
       "summary": "More than 50 million people from Delaware to Maine are under a flood watch, and parts of New England could see 5 to 8 inches of rain. Gusts hit 60 mph at LaGuardia, and New York-area airports had ground stops Thursday morning. Iowa got blizzard conditions, with about 10 inches in Des Moines.",
       "source": "ABC News",
       "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+    },
+    {
+      "id": "mongabay-2026-12-24-attribution-extremes",
+      "published": "2026-12-24T15:14:29+00:00",
+      "tag": "Climate",
+      "icon": "🔬",
+      "title": "Scientists found climate change amplified many of 2026's heat waves and fires",
+      "summary": "World Weather Attribution studies found human-caused warming boosted several of 2026's extremes. It made South Asia's 15-day spring heat wave three times likelier, and conditions behind July's central Spain wildfires at least 20 times more likely. Not every disaster was linked: India's Assam floods were tied to land-use and infrastructure changes.",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/"
     },
     {
       "id": "accuweather-2026-12-23-lake-effect-buffalo-white-christmas",
@@ -60,36 +90,6 @@
       "summary": "The World Meteorological Organization expects this El Niño to peak around January 2027 and then slowly weaken. November ocean temperatures in a key Pacific zone ran 3.2°C above average, and November was the hottest on record globally. Ecuador, Peru and Paraguay have declared emergencies.",
       "source": "World Meteorological Organization",
       "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
-    },
-    {
-      "id": "foxweather-2026-12-21-christmas-eve-cooldown",
-      "published": "2026-12-21T12:57:00-05:00",
-      "tag": "Cold",
-      "icon": "🥶",
-      "title": "Cold air follows the Christmas storm, chilling nearly 160 million people",
-      "summary": "Behind the storm, colder-than-normal air will reach nearly 160 million Americans by Christmas Eve, lingering in the Rockies, Southwest and Plains through Christmas Day. The East runs 15 to 20 degrees warmer than average first, with possible record highs and 2 to 3 inches of rain in some areas.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/christmas-eve-cooldown-below-average-temperatures-millions"
-    },
-    {
-      "id": "abc-2026-12-21-northwest-storm-outages",
-      "published": "2026-12-21T07:36:00-05:00",
-      "tag": "Snow",
-      "icon": "🌨️",
-      "title": "Northwest storm cuts power to over 500,000 customers and snarls Sea-Tac flights",
-      "summary": "Heavy snow, strong winds and soggy ground knocked out power to more than 500,000 customers in Washington, Oregon and northwestern California. Seattle-Tacoma airport briefly halted flights and hundreds were canceled, while the Cascades got several feet of snow. The storm now heads east.",
-      "source": "ABC News",
-      "url": "https://abcnews.com/US/winter-storm-brings-travel-chaos-pacific-northwest-set/story?id=139086740"
-    },
-    {
-      "id": "twc-2026-12-21-south-severe-storms",
-      "published": "2026-12-21T06:41:00-05:00",
-      "tag": "Tornado",
-      "icon": "🌪️",
-      "title": "Severe storms, possibly strong tornadoes, to hit the South Tuesday and Wednesday",
-      "summary": "Millions across the South face severe thunderstorms during Christmas week. On Tuesday, Dallas, Houston, Austin, Oklahoma City, Little Rock and New Orleans could see large hail, damaging winds and tornadoes, some possibly EF2 or stronger. On Wednesday the risk moves to the Southeast, including Atlanta, Birmingham and Tallahassee.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/21/storms/severe/video/christmas-week-severe-storms-south-tornado-hail-wind"
     }
   ]
 }

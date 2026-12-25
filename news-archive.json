@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "foxweather-2026-12-21-christmas-eve-cooldown",
+      "published": "2026-12-21T12:57:00-05:00",
+      "tag": "Cold",
+      "icon": "🥶",
+      "title": "Cold air follows the Christmas storm, chilling nearly 160 million people",
+      "summary": "Behind the storm, colder-than-normal air will reach nearly 160 million Americans by Christmas Eve, lingering in the Rockies, Southwest and Plains through Christmas Day. The East runs 15 to 20 degrees warmer than average first, with possible record highs and 2 to 3 inches of rain in some areas.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/christmas-eve-cooldown-below-average-temperatures-millions"
+    },
+    {
+      "id": "abc-2026-12-21-northwest-storm-outages",
+      "published": "2026-12-21T07:36:00-05:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Northwest storm cuts power to over 500,000 customers and snarls Sea-Tac flights",
+      "summary": "Heavy snow, strong winds and soggy ground knocked out power to more than 500,000 customers in Washington, Oregon and northwestern California. Seattle-Tacoma airport briefly halted flights and hundreds were canceled, while the Cascades got several feet of snow. The storm now heads east.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/US/winter-storm-brings-travel-chaos-pacific-northwest-set/story?id=139086740"
+    },
+    {
+      "id": "twc-2026-12-21-south-severe-storms",
+      "published": "2026-12-21T06:41:00-05:00",
+      "tag": "Tornado",
+      "icon": "🌪️",
+      "title": "Severe storms, possibly strong tornadoes, to hit the South Tuesday and Wednesday",
+      "summary": "Millions across the South face severe thunderstorms during Christmas week. On Tuesday, Dallas, Houston, Austin, Oklahoma City, Little Rock and New Orleans could see large hail, damaging winds and tornadoes, some possibly EF2 or stronger. On Wednesday the risk moves to the Southeast, including Atlanta, Birmingham and Tallahassee.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/21/storms/severe/video/christmas-week-severe-storms-south-tornado-hail-wind"
+    },
+    {
       "id": "foxweather-2026-12-20-midwest-snow-blizzard",
       "published": "2026-12-20T21:30:00-05:00",
       "tag": "Snow",
@@ -887,42 +917,6 @@
       "summary": "Middle Tennessee will run about 7 to 10 degrees below average this weekend, with a high near 52 on Saturday. A low around 29 could bring patchy frost and freezing temps by Sunday morning, so cover sensitive plants. Readings should get closer to normal next week.",
       "source": "NewsChannel 5 Nashville",
       "url": "https://www.newschannel5.com/weather/november-14-2026-dry-chilly-weekend-with-frost-and-freezing-conditions"
-    },
-    {
-      "id": "actionnews5-2026-11-13-midsouth-drought",
-      "published": "2026-11-13T16:28:00-06:00",
-      "tag": "Local",
-      "states": [
-        "AR"
-      ],
-      "icon": "🏜️",
-      "title": "Mid-South drought eases in spots but keeps spreading in eastern Arkansas",
-      "summary": "Memphis has picked up 3.41 inches of rain this month, more than August through October combined, yet it is still about an inch below normal for November. Most of West Tennessee and north Mississippi improved to moderate or severe drought, while eastern Arkansas keeps getting worse. Little rain is expected until a front around Thanksgiving week.",
-      "source": "Action News 5",
-      "url": "https://www.actionnews5.com/2026/11/13/breakdown-drought-improvements-not-everyone/"
-    },
-    {
-      "id": "gizmodo-2026-11-13-polar-vortex",
-      "published": "2026-11-13T15:25:00-05:00",
-      "tag": "Cold",
-      "icon": "🥶",
-      "title": "Record-early polar vortex disruption could bring more cold around Thanksgiving",
-      "summary": "The earliest polar vortex disruption on record pushed Arctic air into the eastern U.S. this week, helping this week's nor'easter drop snow in higher areas. Forecast models hint at another round of cold, and possibly snow, in the East around Thanksgiving weekend.",
-      "source": "Gizmodo",
-      "url": "https://gizmodo.com/unpredecented-polar-vortex-event-arctic-blast-2000839635"
-    },
-    {
-      "id": "accuweather-2026-11-13-texas-weekend-rain",
-      "published": "2026-11-13T13:11:00-06:00",
-      "tag": "Rain",
-      "states": [
-        "TX"
-      ],
-      "icon": "🌧️",
-      "title": "Weekend storm brings a long-awaited soaking to Texas",
-      "summary": "The storm that brought rain and mountain snow to California is crossing Texas and Oklahoma into early next week. Dallas has had just 0.19 inch of rain since Oct. 5, so the downpours should mostly help. Houston, Austin and San Antonio also get storms, and flash flooding is possible in central and coastal Texas.",
-      "source": "AccuWeather",
-      "url": "https://www.accuweather.com/en/weather-forecasts/downpours-to-drench-texas-including-dallas-and-houston-this-weekend/1958501"
     }
   ]
 }
