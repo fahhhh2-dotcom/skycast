@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-25T10:39:47-06:00",
+  "updated": "2026-12-26T10:40:18-06:00",
   "articles": [
+    {
+      "id": "accuweather-2026-12-25-new-years-eve-forecast",
+      "published": "2026-12-25T09:05:00-08:00",
+      "tag": "Forecast",
+      "icon": "🎆",
+      "title": "New Year's Eve forecast: California gets the stormiest night",
+      "summary": "AccuWeather expects the worst New Year's Eve weather in the West, with Pacific rain likely to disrupt celebrations around San Francisco, Los Angeles and San Diego. The Northeast should be mostly dry, with Times Square in the lower to middle 30s, while much of the South and Midwest stays quiet.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/weather-news/new-years-eve-forecast-west-faces-stormiest-weather-to-end-2026/1980552"
+    },
+    {
+      "id": "ap-weathercom-2026-12-25-holiday-travel-cold",
+      "published": "2026-12-25T11:00:00-05:00",
+      "tag": "Cold",
+      "icon": "🥶",
+      "title": "Christmas storms snarl flights as a cold front reaches Florida",
+      "summary": "FlightAware counted nearly 10,000 U.S. flight delays and over 700 cancellations on Christmas Day. More than 130,000 Maine customers lost power, and a strong cold front was set to drop temperatures 20 to 25 degrees below normal in central and northern Florida.",
+      "source": "Associated Press (via The Weather Channel)",
+      "url": "https://weather.com/2026/12/25/news/weather/storms-continue-interrupting-holiday-travel-no-break-from-winters-grasp"
+    },
     {
       "id": "cbs-2026-12-25-christmas-storm-aftermath",
       "published": "2026-12-25T07:54:00-05:00",
@@ -20,6 +40,16 @@
       "summary": "A series of Pacific storms is expected to reach California after Christmas, coming more often as the new year nears. The Sierra could get multiple feet of snow, and lower parts of Northern California may see 6 or more inches of rain over a week. Flooding is possible later on, and the wet pattern may last into early January.",
       "source": "The Weather Channel",
       "url": "https://weather.com/2026/12/24/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow"
+    },
+    {
+      "id": "accuweather-2026-12-24-noreaster-bomb-cyclone",
+      "published": "2026-12-24T10:50:00-08:00",
+      "tag": "Storm",
+      "icon": "🌀",
+      "title": "Nor'easter could become a bomb cyclone and hit the Northeast again",
+      "summary": "A coastal storm is expected to lash the mid-Atlantic and New England from Sunday night into Tuesday. AccuWeather says 1-2 inches of rain could fall from Virginia to Maine, with gusts of 40-60 mph near the coast, more coastal flooding, and up to a foot of snow in some northern mountains.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/winter-weather/nasty-noreaster-to-unleash-wind-driven-rain-interior-snow-early-next-week/1980356"
     },
     {
       "id": "abc-2026-12-24-christmas-eve-storm-flooding",
@@ -60,36 +90,6 @@
       "summary": "Heavy rain and some thunderstorms will stretch from New England to Florida on Christmas Eve, with flash flooding possible along the Northeast I-95 corridor as recent snow melts. Christmas Day brings heavy lake-effect snow to Great Lakes snowbelts, and another storm may form off the East Coast late Sunday.",
       "source": "The Weather Channel",
       "url": "https://weather.com/2026/12/23/travel/christmas-travel-forecast-storm"
-    },
-    {
-      "id": "ap-2026-12-23-midwest-blizzard-texas-tornado",
-      "published": "2026-12-23T08:04:00-05:00",
-      "tag": "Tornado",
-      "icon": "🌪️",
-      "title": "Deadly Texas tornado and Midwest blizzard slam the year's busiest travel day",
-      "summary": "A tornado Tuesday night killed at least one person and damaged more than 100 homes in Jasper County, Texas, near the Louisiana line. In the Midwest, snow and strong winds shut long stretches of two Iowa interstates, with 8 inches or more expected from northern Iowa into Minnesota and Wisconsin.",
-      "source": "Associated Press (via ABC News)",
-      "url": "https://abcnews.com/US/wireStory/blizzard-conditions-snarl-midwest-holiday-travel-texas-tornado-139145056"
-    },
-    {
-      "id": "illinois-2026-12-22-tornadoes-midcentury-study",
-      "published": "2026-12-22T08:43:00-06:00",
-      "tag": "Science",
-      "icon": "🔬",
-      "title": "Study: U.S. tornadoes could be about 30% more common by midcentury",
-      "summary": "University of Illinois researchers project tornado activity rising about 30% on average in 2040–2059 under a high-emissions scenario, and up to 50% in some areas. The Southeast would see the biggest jump, especially in spring. The authors note the scenario may be too extreme.",
-      "source": "University of Illinois News Bureau",
-      "url": "https://news.illinois.edu/study-forecasts-increased-tornado-activity-by-mid-century/"
-    },
-    {
-      "id": "wmo-2026-12-22-el-nino-peak",
-      "published": "2026-12-22T08:04:54+01:00",
-      "tag": "Climate",
-      "icon": "🌊",
-      "title": "WMO: Exceptional El Niño should peak around January, with effects lasting into 2027",
-      "summary": "The World Meteorological Organization expects this El Niño to peak around January 2027 and then slowly weaken. November ocean temperatures in a key Pacific zone ran 3.2°C above average, and November was the hottest on record globally. Ecuador, Peru and Paraguay have declared emergencies.",
-      "source": "World Meteorological Organization",
-      "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
     }
   ]
 }

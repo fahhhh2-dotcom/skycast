@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "ap-2026-12-23-midwest-blizzard-texas-tornado",
+      "published": "2026-12-23T08:04:00-05:00",
+      "tag": "Tornado",
+      "icon": "🌪️",
+      "title": "Deadly Texas tornado and Midwest blizzard slam the year's busiest travel day",
+      "summary": "A tornado Tuesday night killed at least one person and damaged more than 100 homes in Jasper County, Texas, near the Louisiana line. In the Midwest, snow and strong winds shut long stretches of two Iowa interstates, with 8 inches or more expected from northern Iowa into Minnesota and Wisconsin.",
+      "source": "Associated Press (via ABC News)",
+      "url": "https://abcnews.com/US/wireStory/blizzard-conditions-snarl-midwest-holiday-travel-texas-tornado-139145056"
+    },
+    {
+      "id": "illinois-2026-12-22-tornadoes-midcentury-study",
+      "published": "2026-12-22T08:43:00-06:00",
+      "tag": "Science",
+      "icon": "🔬",
+      "title": "Study: U.S. tornadoes could be about 30% more common by midcentury",
+      "summary": "University of Illinois researchers project tornado activity rising about 30% on average in 2040–2059 under a high-emissions scenario, and up to 50% in some areas. The Southeast would see the biggest jump, especially in spring. The authors note the scenario may be too extreme.",
+      "source": "University of Illinois News Bureau",
+      "url": "https://news.illinois.edu/study-forecasts-increased-tornado-activity-by-mid-century/"
+    },
+    {
+      "id": "wmo-2026-12-22-el-nino-peak",
+      "published": "2026-12-22T08:04:54+01:00",
+      "tag": "Climate",
+      "icon": "🌊",
+      "title": "WMO: Exceptional El Niño should peak around January, with effects lasting into 2027",
+      "summary": "The World Meteorological Organization expects this El Niño to peak around January 2027 and then slowly weaken. November ocean temperatures in a key Pacific zone ran 3.2°C above average, and November was the hottest on record globally. Ecuador, Peru and Paraguay have declared emergencies.",
+      "source": "World Meteorological Organization",
+      "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+    },
+    {
       "id": "foxweather-2026-12-21-christmas-eve-cooldown",
       "published": "2026-12-21T12:57:00-05:00",
       "tag": "Cold",
@@ -884,39 +914,6 @@
       "summary": "Waves of 6 to 9 feet were forecast in spots like Ventura's Surfers Point on Sunday, and piers in Manhattan Beach, Huntington Beach, Ventura and San Diego's Pacific Beach closed at times. Waves washed away a protective berm in Seal Beach. Dangerous rip currents may last all week as rain chances return Monday.",
       "source": "ABC7 Los Angeles",
       "url": "https://abc7.com/post/large-waves-continue-pound-southern-california-coast-rain-chances-return-surf-hazards-persist/20043533"
-    },
-    {
-      "id": "foxweather-2026-11-15-thanksgiving-outlook",
-      "published": "2026-11-15T09:51:00-05:00",
-      "tag": "Forecast",
-      "icon": "🦃",
-      "title": "Early Thanksgiving outlook: warm North, cooler and stormier South",
-      "summary": "A storm could bring rain from the Mississippi and Ohio valleys to the East Coast early in Thanksgiving week, then move offshore before the holiday. The Northeast and Great Lakes look unusually warm, while the Southwest and southern Plains run cooler. Severe storms are possible in Texas and the Gulf Coast over the holiday weekend.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/thanksgiving-weather-outlook-we-two-weeks-away-from-turkey-time"
-    },
-    {
-      "id": "foxweather-2026-11-14-super-el-nino-west-snow",
-      "published": "2026-11-14T14:19:00-05:00",
-      "tag": "Snow",
-      "icon": "❄️",
-      "title": "Super El Niño could mean a snowier winter for the Mountain West",
-      "summary": "After record-low snowpack last winter, NOAA and European outlooks favor above-average snow from November to March for the Sierra Nevada, Great Basin, Wasatch and central Rockies. The Cascades may come in below average. That mountain snow is a key water source for the Colorado River and the Southwest.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/super-el-nino-increase-snow-mountain-west-winter"
-    },
-    {
-      "id": "wtvf-2026-11-14-nashville-frost",
-      "published": "2026-11-14T06:39:26-05:00",
-      "tag": "Cold",
-      "states": [
-        "TN"
-      ],
-      "icon": "🌡️",
-      "title": "Nashville in for a sunny but chilly weekend, with frost possible tonight",
-      "summary": "Middle Tennessee will run about 7 to 10 degrees below average this weekend, with a high near 52 on Saturday. A low around 29 could bring patchy frost and freezing temps by Sunday morning, so cover sensitive plants. Readings should get closer to normal next week.",
-      "source": "NewsChannel 5 Nashville",
-      "url": "https://www.newschannel5.com/weather/november-14-2026-dry-chilly-weekend-with-frost-and-freezing-conditions"
     }
   ]
 }
