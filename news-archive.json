@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "mongabay-2026-12-24-attribution-extremes",
+      "published": "2026-12-24T15:14:29+00:00",
+      "tag": "Climate",
+      "icon": "🔬",
+      "title": "Scientists found climate change amplified many of 2026's heat waves and fires",
+      "summary": "World Weather Attribution studies found human-caused warming boosted several of 2026's extremes. It made South Asia's 15-day spring heat wave three times likelier, and conditions behind July's central Spain wildfires at least 20 times more likely. Not every disaster was linked: India's Assam floods were tied to land-use and infrastructure changes.",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/"
+    },
+    {
+      "id": "accuweather-2026-12-23-lake-effect-buffalo-white-christmas",
+      "published": "2026-12-23T09:54:00-08:00",
+      "tag": "Snow",
+      "icon": "🌨️",
+      "title": "Lake-effect snow to bury Buffalo as a cold blast brings a surprise white Christmas",
+      "summary": "Cold winds behind the storm could dump 1 to 3 feet of lake-effect snow, with 12 to 18 inches expected in downtown Buffalo. Mountains from the Carolinas to New England may get a few inches by Christmas morning. Big cities like New York and Boston aren't expected to see any snow stick.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/winter-weather/cold-christmas-winds-to-bring-snow-as-lake-effect-snow-buries-buffalo/1979336"
+    },
+    {
+      "id": "weathercom-2026-12-23-christmas-eve-day-forecast",
+      "published": "2026-12-23T08:30:00-05:00",
+      "tag": "Rain",
+      "icon": "🌧️",
+      "title": "Soggy, windy Christmas Eve in the East, then lake-effect snow and a new storm",
+      "summary": "Heavy rain and some thunderstorms will stretch from New England to Florida on Christmas Eve, with flash flooding possible along the Northeast I-95 corridor as recent snow melts. Christmas Day brings heavy lake-effect snow to Great Lakes snowbelts, and another storm may form off the East Coast late Sunday.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/23/travel/christmas-travel-forecast-storm"
+    },
+    {
       "id": "ap-2026-12-23-midwest-blizzard-texas-tornado",
       "published": "2026-12-23T08:04:00-05:00",
       "tag": "Tornado",
@@ -875,45 +905,6 @@
       "summary": "High pressure will keep much of the East dry and sunny this week, with highs 5 to 15 degrees above average. New York and Chicago could reach the mid-60s Thursday and Friday, and Nashville, Atlanta and Charlotte may near 70. The dry stretch could raise wildfire risk in drought areas.",
       "source": "AccuWeather",
       "url": "https://www.accuweather.com/en/weather-forecasts/november-warmup-to-spread-across-much-of-eastern-us-how-long-will-it-last/1959124"
-    },
-    {
-      "id": "foxweather-2026-11-16-florida-flood-week",
-      "published": "2026-11-16T10:46:00-05:00",
-      "tag": "Flood",
-      "states": [
-        "FL"
-      ],
-      "icon": "🌊",
-      "title": "Florida's Atlantic coast faces a week of flooding rain, with Brevard most at risk",
-      "summary": "Repeated downpours are set to soak Florida's east coast from Tuesday through Friday, with 4 to 6 inches widely and over 8 inches in spots. Parts of Brevard County face a Level 3 of 4 flash flood risk Wednesday. Forecasters say the storms could turn into a coastal storm by Saturday, bringing wind and rain to the Southeast.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/week-rain-nasty-winds-douse-florida-flood-threat"
-    },
-    {
-      "id": "fox35-2026-11-16-florida-heavy-rain",
-      "published": "2026-11-16T05:49:00-05:00",
-      "tag": "Rain",
-      "states": [
-        "FL"
-      ],
-      "icon": "🌧️",
-      "title": "Florida's Atlantic coast braces for days of heavy rain bands",
-      "summary": "Easterly winds off the Atlantic could push repeated bands of heavy rain into Central Florida from Tuesday through Friday. Most areas may see 2 to 4 inches, with 5 to 7 possible in spots, and flooding is most likely south of Cape Canaveral midweek. The St. Johns River is already in major flood at Cocoa.",
-      "source": "FOX 35 Orlando",
-      "url": "https://www.fox35orlando.com/news/orlando-weather-el-nino-may-bring-heavy-rainfall-flooding-risk-week"
-    },
-    {
-      "id": "abc7-2026-11-15-socal-high-surf",
-      "published": "2026-11-15T23:11:00-08:00",
-      "tag": "Storm",
-      "states": [
-        "CA"
-      ],
-      "icon": "🌊",
-      "title": "Big surf pounds Southern California beaches and closes piers",
-      "summary": "Waves of 6 to 9 feet were forecast in spots like Ventura's Surfers Point on Sunday, and piers in Manhattan Beach, Huntington Beach, Ventura and San Diego's Pacific Beach closed at times. Waves washed away a protective berm in Seal Beach. Dangerous rip currents may last all week as rain chances return Monday.",
-      "source": "ABC7 Los Angeles",
-      "url": "https://abc7.com/post/large-waves-continue-pound-southern-california-coast-rain-chances-return-surf-hazards-persist/20043533"
     }
   ]
 }

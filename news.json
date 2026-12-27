@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-26T10:40:18-06:00",
+  "updated": "2026-12-27T10:39:22-06:00",
   "articles": [
+    {
+      "id": "weathercom-2026-12-27-noreaster-bomb-cyclone",
+      "published": "2026-12-27T09:30:00-05:00",
+      "tag": "Storm",
+      "icon": "🌀",
+      "title": "Nor'easter may bomb out Monday, with 70 mph gusts and flood watches for 64 million",
+      "summary": "A nor'easter could strengthen into a bomb cyclone from Sunday night into Tuesday, peaking Monday. Flood watches cover about 64 million people from North Carolina to New England, gusts may reach 70 mph near the Massachusetts coast, and heavy snow is expected in northern New England, the Adirondacks and the Catskills.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/27/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast"
+    },
+    {
+      "id": "foxweather-2026-12-26-pch-landslide",
+      "published": "2026-12-26T18:56:00-05:00",
+      "tag": "Local",
+      "icon": "⛰️",
+      "title": "Landslide closes Pacific Coast Highway indefinitely as more California storms loom",
+      "summary": "A landslide has shut a stretch of Pacific Coast Highway near the Ventura and Los Angeles County line in both directions, with no reopening date. Caltrans says rock and dirt keep falling and will check the slope daily. Another storm system is expected in the region from Wednesday, Dec. 30, through Saturday, Jan. 2.",
+      "source": "FOX Weather",
+      "url": "https://www.foxweather.com/weather-news/landslide-shuts-down-pacific-coast-highway-storm-california"
+    },
+    {
+      "id": "ap-2026-12-26-georgia-dam-freeze-warnings",
+      "published": "2026-12-26T12:37:00-05:00",
+      "tag": "Flood",
+      "icon": "🌊",
+      "title": "Storms pause for the weekend, leaving a damaged Georgia dam and Southern freeze warnings",
+      "summary": "A dam partially broke in Coffee County, Georgia, forcing evacuations and rescues, and some residents near Connecticut's overflowing Yantic River were ordered to leave. Temperatures dropped as much as 30 degrees in places, bringing freeze warnings to parts of southeast Alabama, southern Georgia and northern Florida.",
+      "source": "Associated Press (via NY1)",
+      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/26/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts"
+    },
     {
       "id": "accuweather-2026-12-25-new-years-eve-forecast",
       "published": "2026-12-25T09:05:00-08:00",
@@ -60,36 +90,6 @@
       "summary": "More than 50 million people from Delaware to Maine are under a flood watch, and parts of New England could see 5 to 8 inches of rain. Gusts hit 60 mph at LaGuardia, and New York-area airports had ground stops Thursday morning. Iowa got blizzard conditions, with about 10 inches in Des Moines.",
       "source": "ABC News",
       "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
-    },
-    {
-      "id": "mongabay-2026-12-24-attribution-extremes",
-      "published": "2026-12-24T15:14:29+00:00",
-      "tag": "Climate",
-      "icon": "🔬",
-      "title": "Scientists found climate change amplified many of 2026's heat waves and fires",
-      "summary": "World Weather Attribution studies found human-caused warming boosted several of 2026's extremes. It made South Asia's 15-day spring heat wave three times likelier, and conditions behind July's central Spain wildfires at least 20 times more likely. Not every disaster was linked: India's Assam floods were tied to land-use and infrastructure changes.",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/"
-    },
-    {
-      "id": "accuweather-2026-12-23-lake-effect-buffalo-white-christmas",
-      "published": "2026-12-23T09:54:00-08:00",
-      "tag": "Snow",
-      "icon": "🌨️",
-      "title": "Lake-effect snow to bury Buffalo as a cold blast brings a surprise white Christmas",
-      "summary": "Cold winds behind the storm could dump 1 to 3 feet of lake-effect snow, with 12 to 18 inches expected in downtown Buffalo. Mountains from the Carolinas to New England may get a few inches by Christmas morning. Big cities like New York and Boston aren't expected to see any snow stick.",
-      "source": "AccuWeather",
-      "url": "https://www.accuweather.com/en/winter-weather/cold-christmas-winds-to-bring-snow-as-lake-effect-snow-buries-buffalo/1979336"
-    },
-    {
-      "id": "weathercom-2026-12-23-christmas-eve-day-forecast",
-      "published": "2026-12-23T08:30:00-05:00",
-      "tag": "Rain",
-      "icon": "🌧️",
-      "title": "Soggy, windy Christmas Eve in the East, then lake-effect snow and a new storm",
-      "summary": "Heavy rain and some thunderstorms will stretch from New England to Florida on Christmas Eve, with flash flooding possible along the Northeast I-95 corridor as recent snow melts. Christmas Day brings heavy lake-effect snow to Great Lakes snowbelts, and another storm may form off the East Coast late Sunday.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/23/travel/christmas-travel-forecast-storm"
     }
   ]
 }
