@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "accuweather-2026-12-24-noreaster-bomb-cyclone",
+      "published": "2026-12-24T10:50:00-08:00",
+      "tag": "Storm",
+      "icon": "🌀",
+      "title": "Nor'easter could become a bomb cyclone and hit the Northeast again",
+      "summary": "A coastal storm is expected to lash the mid-Atlantic and New England from Sunday night into Tuesday. AccuWeather says 1-2 inches of rain could fall from Virginia to Maine, with gusts of 40-60 mph near the coast, more coastal flooding, and up to a foot of snow in some northern mountains.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/winter-weather/nasty-noreaster-to-unleash-wind-driven-rain-interior-snow-early-next-week/1980356"
+    },
+    {
+      "id": "abc-2026-12-24-christmas-eve-storm-flooding",
+      "published": "2026-12-24T11:29:00-05:00",
+      "tag": "Flood",
+      "icon": "🌧️",
+      "title": "Christmas Eve storm drenches the East as NYC airports pause flights",
+      "summary": "More than 50 million people from Delaware to Maine are under a flood watch, and parts of New England could see 5 to 8 inches of rain. Gusts hit 60 mph at LaGuardia, and New York-area airports had ground stops Thursday morning. Iowa got blizzard conditions, with about 10 inches in Des Moines.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+    },
+    {
       "id": "mongabay-2026-12-24-attribution-extremes",
       "published": "2026-12-24T15:14:29+00:00",
       "tag": "Climate",
@@ -885,26 +905,6 @@
       "summary": "Another atmospheric river reaches California Tuesday night, bringing a flash flood threat to more than 30 million people through Thursday. The Bay Area could get 2 to 3 inches of rain Wednesday, then heavy rain shifts to Los Angeles Thursday, where burn scars face debris flow risk. The highest Sierra peaks could see over 4 feet of snow.",
       "source": "FOX Weather",
       "url": "https://www.foxweather.com/weather-news/30-million-along-california-coast-under-flash-flood-threat-from-latest-atmospheric-river-storm"
-    },
-    {
-      "id": "weathercom-2026-11-17-weekend-travel-outlook",
-      "published": "2026-11-17T05:33:00-05:00",
-      "tag": "Forecast",
-      "icon": "🌨️",
-      "title": "Rain and mountain snow could slow weekend travel in the West and Plains",
-      "summary": "This weekend, Nov. 20-22, a storm could spread snow from the Four Corners toward the Northern Plains, while a new system brings rain and mountain snow from San Francisco to Seattle. Showers linger in Florida and along the Southeast coast, and storms may reach the I-95 corridor Sunday. Thanksgiving week looks warmer than average for most of the country.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/11/17/holiday/thanksgiving/thanksgiving-getaway-weekend-weather-outlook-west-central-us"
-    },
-    {
-      "id": "accuweather-2026-11-16-eastern-warmup",
-      "published": "2026-11-16T12:49:00-06:00",
-      "tag": "Heat",
-      "icon": "☀️",
-      "title": "Sunny, unusually mild days ahead for much of the eastern U.S.",
-      "summary": "High pressure will keep much of the East dry and sunny this week, with highs 5 to 15 degrees above average. New York and Chicago could reach the mid-60s Thursday and Friday, and Nashville, Atlanta and Charlotte may near 70. The dry stretch could raise wildfire risk in drought areas.",
-      "source": "AccuWeather",
-      "url": "https://www.accuweather.com/en/weather-forecasts/november-warmup-to-spread-across-much-of-eastern-us-how-long-will-it-last/1959124"
     }
   ]
 }

@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-27T10:39:22-06:00",
+  "updated": "2026-12-28T10:40:02.905849-06:00",
   "articles": [
+    {
+      "id": "foxweather-2026-12-28-mount-washington-hiker",
+      "published": "2026-12-28T10:29:36-05:00",
+      "tag": "Local",
+      "icon": "🏔️",
+      "title": "Hiker lost in Christmas Eve storm on Mount Washington found dead",
+      "summary": "A hiker reported overdue on Christmas Eve was found dead in New Hampshire's Ellis River on Saturday after a 40-hour search by about 30 volunteers, park officials and the National Guard. During the storm, the summit saw heavy rain, fog and winds up to 120 mph, and nearby Jackson recorded 7.45 inches of rain.",
+      "source": "FOX Weather",
+      "url": "https://foxweather.com/weather-news/missing-hiker-dies-severe-weather-new-hampshire-mount-washington"
+    },
+    {
+      "id": "weathercom-2026-12-28-noreaster-outages",
+      "published": "2026-12-28T07:15:33-05:00",
+      "tag": "Storm",
+      "icon": "🌬️",
+      "title": "Nor'easter cuts power to 400,000 and strands drivers on Virginia interstates",
+      "summary": "The East Coast storm knocked out power to about 400,000 homes and businesses Monday morning, most of them in Virginia and West Virginia, where some towns got over a foot of snow. Dozens of drivers were stuck overnight on I-81 and I-77 after crashes. Flood watches cover 65 million people from North Carolina to New England.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/28/news/weather/liveblogs/east-coast-noreaster-updates"
+    },
     {
       "id": "weathercom-2026-12-27-noreaster-bomb-cyclone",
       "published": "2026-12-27T09:30:00-05:00",
@@ -70,26 +90,6 @@
       "summary": "A series of Pacific storms is expected to reach California after Christmas, coming more often as the new year nears. The Sierra could get multiple feet of snow, and lower parts of Northern California may see 6 or more inches of rain over a week. Flooding is possible later on, and the wet pattern may last into early January.",
       "source": "The Weather Channel",
       "url": "https://weather.com/2026/12/24/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow"
-    },
-    {
-      "id": "accuweather-2026-12-24-noreaster-bomb-cyclone",
-      "published": "2026-12-24T10:50:00-08:00",
-      "tag": "Storm",
-      "icon": "🌀",
-      "title": "Nor'easter could become a bomb cyclone and hit the Northeast again",
-      "summary": "A coastal storm is expected to lash the mid-Atlantic and New England from Sunday night into Tuesday. AccuWeather says 1-2 inches of rain could fall from Virginia to Maine, with gusts of 40-60 mph near the coast, more coastal flooding, and up to a foot of snow in some northern mountains.",
-      "source": "AccuWeather",
-      "url": "https://www.accuweather.com/en/winter-weather/nasty-noreaster-to-unleash-wind-driven-rain-interior-snow-early-next-week/1980356"
-    },
-    {
-      "id": "abc-2026-12-24-christmas-eve-storm-flooding",
-      "published": "2026-12-24T11:29:00-05:00",
-      "tag": "Flood",
-      "icon": "🌧️",
-      "title": "Christmas Eve storm drenches the East as NYC airports pause flights",
-      "summary": "More than 50 million people from Delaware to Maine are under a flood watch, and parts of New England could see 5 to 8 inches of rain. Gusts hit 60 mph at LaGuardia, and New York-area airports had ground stops Thursday morning. Iowa got blizzard conditions, with about 10 inches in Des Moines.",
-      "source": "ABC News",
-      "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
     }
   ]
 }
