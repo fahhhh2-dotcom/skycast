@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "ap-weathercom-2026-12-25-holiday-travel-cold",
+      "published": "2026-12-25T11:00:00-05:00",
+      "tag": "Cold",
+      "icon": "🥶",
+      "title": "Christmas storms snarl flights as a cold front reaches Florida",
+      "summary": "FlightAware counted nearly 10,000 U.S. flight delays and over 700 cancellations on Christmas Day. More than 130,000 Maine customers lost power, and a strong cold front was set to drop temperatures 20 to 25 degrees below normal in central and northern Florida.",
+      "source": "Associated Press (via The Weather Channel)",
+      "url": "https://weather.com/2026/12/25/news/weather/storms-continue-interrupting-holiday-travel-no-break-from-winters-grasp"
+    },
+    {
+      "id": "cbs-2026-12-25-christmas-storm-aftermath",
+      "published": "2026-12-25T07:54:00-05:00",
+      "tag": "Storm",
+      "icon": "🌊",
+      "title": "Christmas storm leaves floods, outages and a record soaking in New York",
+      "summary": "The storm that drenched the East left nearly 240,000 utility customers without power Friday morning, mostly in the Northeast. Central Park logged 3.03 inches on Christmas Eve, New York City's wettest on record, and more than 780 U.S. flights were canceled Thursday. Lake-effect snow could bury Buffalo under more than a foot by Saturday.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
+    },
+    {
+      "id": "weathercom-2026-12-24-california-new-year-storms",
+      "published": "2026-12-24T16:15:00-05:00",
+      "tag": "Rain",
+      "icon": "🌧️",
+      "title": "Pacific storms to soak California and pile feet of snow on the Sierra into New Year",
+      "summary": "A series of Pacific storms is expected to reach California after Christmas, coming more often as the new year nears. The Sierra could get multiple feet of snow, and lower parts of Northern California may see 6 or more inches of rain over a week. Flooding is possible later on, and the wet pattern may last into early January.",
+      "source": "The Weather Channel",
+      "url": "https://weather.com/2026/12/24/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow"
+    },
+    {
       "id": "accuweather-2026-12-24-noreaster-bomb-cyclone",
       "published": "2026-12-24T10:50:00-08:00",
       "tag": "Storm",
@@ -869,42 +899,6 @@
       "summary": "A low expected to form off Florida by Friday may bring rain, wind and coastal flooding from northeast Florida to Virginia this weekend, then reach the Northeast Sunday into Monday. It could earn the name Kyle, and flight delays are possible at Northeast hubs Monday.",
       "source": "The Weather Channel",
       "url": "https://weather.com/2026/11/19/forecast/regional/east-coast-storm-coastal-flooding-winds-rain-kyle"
-    },
-    {
-      "id": "abc7-2026-11-18-bay-area-waterspouts",
-      "published": "2026-11-18T05:11:59-08:00",
-      "tag": "Local",
-      "states": [
-        "CA"
-      ],
-      "icon": "🌪️",
-      "title": "Rare waterspouts and tornado warnings hit the Bay Area as storms roll in",
-      "summary": "Two waterspouts spun up over San Francisco Bay near Candlestick Point and Brisbane, something NOAA records show hasn't happened there in 28 years. No damage was reported. Santa Cruz County also saw two tornado warnings without a confirmed tornado, and Wednesday's storm could drop 1 to 2 inches of rain.",
-      "source": "ABC7 San Francisco",
-      "url": "https://abc7news.com/live-updates/live-bay-area-storm-updates-tornado-warning-issued-santa-cruz-county-waterspouts-spotted-san-francisco/20045464/entry/20047161/"
-    },
-    {
-      "id": "cnn-2026-11-17-super-el-nino-records",
-      "published": "2026-11-17T16:58:00-05:00",
-      "tag": "Science",
-      "icon": "🔬",
-      "title": "Record-setting super El Niño comes as Atlantic logs just one hurricane",
-      "summary": "Parts of the eastern tropical Pacific are running up to 18°F warmer than normal, and by many measures this is the strongest super El Niño yet seen. The Atlantic has produced only one hurricane this season, a first since 1925. Waters off California are also near record warmth.",
-      "source": "CNN",
-      "url": "https://www.yahoo.com/news/science/articles/not-parents-el-ni-o-215812013.html"
-    },
-    {
-      "id": "foxweather-2026-11-17-california-atmospheric-river",
-      "published": "2026-11-17T09:06:00-05:00",
-      "tag": "Storm",
-      "states": [
-        "CA"
-      ],
-      "icon": "🌧️",
-      "title": "Next atmospheric river puts 30 million Californians at risk of flash flooding",
-      "summary": "Another atmospheric river reaches California Tuesday night, bringing a flash flood threat to more than 30 million people through Thursday. The Bay Area could get 2 to 3 inches of rain Wednesday, then heavy rain shifts to Los Angeles Thursday, where burn scars face debris flow risk. The highest Sierra peaks could see over 4 feet of snow.",
-      "source": "FOX Weather",
-      "url": "https://www.foxweather.com/weather-news/30-million-along-california-coast-under-flash-flood-threat-from-latest-atmospheric-river-storm"
     }
   ]
 }

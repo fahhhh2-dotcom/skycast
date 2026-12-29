@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-28T10:40:02.905849-06:00",
+  "updated": "2026-12-29T10:39:40.699997-06:00",
   "articles": [
+    {
+      "id": "bloomberg-2026-12-29-noreaster-outages",
+      "published": "2026-12-29T09:16:21-05:00",
+      "tag": "Storm",
+      "icon": "🌨️",
+      "title": "Nor'easter leaves over 650,000 without power and buries the Appalachians",
+      "summary": "Outages from the nor'easter climbed past 650,000, mostly in Virginia, West Virginia, Maine and Massachusetts, after gusts topped 75 mph. Parts of the central Appalachians got more than 2 feet of snow. The storm is weakening as it heads toward Canada, but northern New York could still see up to another foot.",
+      "source": "Bloomberg (via Insurance Journal)",
+      "url": "https://www.insurancejournal.com/news/east/2026/12/29/897298.htm"
+    },
+    {
+      "id": "aljazeera-2026-12-29-wwa-annual-report",
+      "published": "2026-12-29T12:00:00+03:00",
+      "tag": "Climate",
+      "icon": "🔬",
+      "title": "Climate change played a role in 19 of 24 extreme events studied in 2026",
+      "summary": "World Weather Attribution's yearly report looked closely at 24 disasters and found a climate change link in 19 of them. It also notes November 2026 was the first month ever to average more than 2°C above pre-industrial levels.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
+    },
+    {
+      "id": "accuweather-2026-12-28-california-atmospheric-river",
+      "published": "2026-12-28T12:10:00-08:00",
+      "tag": "Rain",
+      "icon": "🌧️",
+      "title": "Atmospheric river aims at California, with up to 12 feet of Sierra snow",
+      "summary": "Up to three Pacific storms could hit California into early January, with 4 to 8 inches of rain in places and 6 to 12 feet of snow in the Sierra Nevada. Flood watches cover the Bay Area and Central Coast, and rain may fall on the Rose Parade Friday morning.",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/weather-news/atmospheric-river-threatens-californias-new-years-plans-as-sierra-braces-for-up-to-12-feet-of-snow/1981104"
+    },
     {
       "id": "foxweather-2026-12-28-mount-washington-hiker",
       "published": "2026-12-28T10:29:36-05:00",
@@ -60,36 +90,6 @@
       "summary": "AccuWeather expects the worst New Year's Eve weather in the West, with Pacific rain likely to disrupt celebrations around San Francisco, Los Angeles and San Diego. The Northeast should be mostly dry, with Times Square in the lower to middle 30s, while much of the South and Midwest stays quiet.",
       "source": "AccuWeather",
       "url": "https://www.accuweather.com/en/weather-news/new-years-eve-forecast-west-faces-stormiest-weather-to-end-2026/1980552"
-    },
-    {
-      "id": "ap-weathercom-2026-12-25-holiday-travel-cold",
-      "published": "2026-12-25T11:00:00-05:00",
-      "tag": "Cold",
-      "icon": "🥶",
-      "title": "Christmas storms snarl flights as a cold front reaches Florida",
-      "summary": "FlightAware counted nearly 10,000 U.S. flight delays and over 700 cancellations on Christmas Day. More than 130,000 Maine customers lost power, and a strong cold front was set to drop temperatures 20 to 25 degrees below normal in central and northern Florida.",
-      "source": "Associated Press (via The Weather Channel)",
-      "url": "https://weather.com/2026/12/25/news/weather/storms-continue-interrupting-holiday-travel-no-break-from-winters-grasp"
-    },
-    {
-      "id": "cbs-2026-12-25-christmas-storm-aftermath",
-      "published": "2026-12-25T07:54:00-05:00",
-      "tag": "Storm",
-      "icon": "🌊",
-      "title": "Christmas storm leaves floods, outages and a record soaking in New York",
-      "summary": "The storm that drenched the East left nearly 240,000 utility customers without power Friday morning, mostly in the Northeast. Central Park logged 3.03 inches on Christmas Eve, New York City's wettest on record, and more than 780 U.S. flights were canceled Thursday. Lake-effect snow could bury Buffalo under more than a foot by Saturday.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
-    },
-    {
-      "id": "weathercom-2026-12-24-california-new-year-storms",
-      "published": "2026-12-24T16:15:00-05:00",
-      "tag": "Rain",
-      "icon": "🌧️",
-      "title": "Pacific storms to soak California and pile feet of snow on the Sierra into New Year",
-      "summary": "A series of Pacific storms is expected to reach California after Christmas, coming more often as the new year nears. The Sierra could get multiple feet of snow, and lower parts of Northern California may see 6 or more inches of rain over a week. Flooding is possible later on, and the wet pattern may last into early January.",
-      "source": "The Weather Channel",
-      "url": "https://weather.com/2026/12/24/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow"
     }
   ]
 }
